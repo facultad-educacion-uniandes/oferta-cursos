@@ -151,6 +151,7 @@ window.OFERTA = {
       "modalidad": "PRESENCIAL",
       "imagen": "media/course-86.webp",
       "descripcion": [],
+      "fijarPrerrequisitos": true,
       "obligatoriaEn": [],
       "electivaEn": [],
       "secciones": [
@@ -590,6 +591,7 @@ window.OFERTA = {
         "La práctica formativa I, en particular, está orientada al desarrollo de la capacidad de los estudiantes en ser observadores sistemáticos, rigurosos y responsables del ambiente social, emocional y de aprendizaje del aula, a través de un modelo de vanguardia. Esto les permite a los estudiantes matizar su observación, su juicio y su concepto con los lentes de un profesional crítico, orientado por la búsqueda de la excelencia de su profesión y de la construcción de una cultura de la ética del cuidado en el aula."
       ],
       "prerrequisitos": "Educación: Teorías y retos del aprendizaje",
+      "fijarPrerrequisitos": true,
       "observaciones": "Solo para estudiantes que cursan cuarto semestre en adelante.",
       "obligatoriaEn": [
         "Licenciatura en Artes",
@@ -628,8 +630,7 @@ window.OFERTA = {
           ],
           "profesores": []
         }
-      ],
-      "fijarPrerrequisitos": true
+      ]
     },
     {
       "id": "c73",
@@ -760,6 +761,7 @@ window.OFERTA = {
         "En resumen, los estudiantes tendrán la oportunidad de complementar y profundizar en el conocimiento didáctico necesario para la planificación, puesta en práctica y evaluación de unidades didácticas."
       ],
       "prerrequisitos": "Educación General: English 06\nEducación: Evaluación del aprendizaje · Clima de aula y competencias socioemocionales · Diseño curricular",
+      "fijarPrerrequisitos": true,
       "correquisitos": "Práctica Profesional 1",
       "obligatoriaEn": [
         "Licenciatura en Artes",
@@ -798,8 +800,7 @@ window.OFERTA = {
           ],
           "profesores": []
         }
-      ],
-      "fijarPrerrequisitos": true
+      ]
     },
     {
       "id": "c69",
@@ -818,6 +819,7 @@ window.OFERTA = {
         "Los estudiantes que toman este curso lograrán lo descrito arriba gracias a la práctica constante, la reflexión sobre sus propias actividades, el intercambio con sus pares y el uso de la escritura académica para comunicar sus ideas, sus hallazgos y para dar cuenta de su propio proceso de aprendizaje."
       ],
       "prerrequisitos": "Educación General: English 06\nEducación: Retos pedagógicos de la disciplina 1",
+      "fijarPrerrequisitos": true,
       "correquisitos": "Práctica Profesional 2",
       "obligatoriaEn": [
         "Licenciatura en Artes",
@@ -845,8 +847,7 @@ window.OFERTA = {
             "p6"
           ]
         }
-      ],
-      "fijarPrerrequisitos": true
+      ]
     },
     {
       "id": "c68",
@@ -863,6 +864,7 @@ window.OFERTA = {
         "La práctica profesional está orientada hacia el análisis e integración de la multiplicidad de dimensiones del mundo escolar y de la intervención pedagógica para desarrollar el juicio experto del docente: las dinámicas de aprendizaje y enseñanza relacionadas con la práctica intencionada en el aula, los espacios y recursos para el aprendizaje, la escuela y su contexto, la cultura institucional, el clima escolar, la responsabilidad ética del docente y el sentido social y político de la educación. Por consiguiente, desarrollar el juicio experto del docente implica tomar conciencia de cuáles son las acciones y “movidas” pedagógicas que mejor se ajustan a su disciplina (el área); anticipar los posibles errores en los conceptos y en los procedimientos; identificar y analizar las soluciones incorrectas, alternativas o creativas (en vez de descartarlas o sólo juzgarlas); conocer las ideas que no están considerando sus estudiantes, entender cómo están entendiendo ellos y anticipar posibles malentendidos y sus confusiones; generar un ambiente cálido en el que priman el apoyo y el cuidado para que los estudiantes puedan explorar, equivocarse y sentirse motivados; y asegurar los recursos, estrategias y planeación que aseguren que se maximiza el tiempo para el aprendizaje."
       ],
       "prerrequisitos": "Educación General: English 06\nEducación: Lab. la educación en Colombia · Lab el sentido de la educación · Práctica formativa 3 · El sentido de la educación · La educación en Colombia",
+      "correquisitos": "Retos pedagógicos de la disciplina 1",
       "observaciones": "Es necesario haber cursado el 80% de los cursos disciplinares.",
       "obligatoriaEn": [
         "Licenciatura en Artes",
@@ -903,8 +905,7 @@ window.OFERTA = {
             "p10"
           ]
         }
-      ],
-      "correquisitos": "Retos pedagógicos de la disciplina 1"
+      ]
     },
     {
       "id": "c67",
@@ -921,6 +922,8 @@ window.OFERTA = {
         "Desarrollar las competencias necesarias para ejercer de manera autónoma una docencia intencionada en la que los conocimientos, la observación, la planeación y la reflexión les permita asumir los retos profesionales en los contextos educativos."
       ],
       "prerrequisitos": "Educación: Práctica profesional 1",
+      "fijarPrerrequisitos": true,
+      "correquisitos": "Retos pedagógicos de la disciplina 2",
       "observaciones": "Es necesario haber cursado el 100% de los cursos disciplinares.",
       "obligatoriaEn": [
         "Licenciatura en Artes",
@@ -948,9 +951,7 @@ window.OFERTA = {
             "p11"
           ]
         }
-      ],
-      "fijarPrerrequisitos": true,
-      "correquisitos": "Retos pedagógicos de la disciplina 2"
+      ]
     },
     {
       "id": "c66",
@@ -1393,6 +1394,16 @@ window.OFERTA = {
             "p9",
             "p13"
           ]
+        },
+        {
+          "nrc": "87525",
+          "horario": [],
+          "profesores": []
+        },
+        {
+          "nrc": "87526",
+          "horario": [],
+          "profesores": []
         }
       ]
     },
@@ -1949,6 +1960,7 @@ window.OFERTA = {
       "imagen": "media/course-16.webp",
       "descripcion": [],
       "prerrequisitos": "Todos estos: Inglés doctorados 2 · Elaboración de propuesta II · Examen comprensivo · Prueba capacidad investigativa · Avanzado investigación cualitativa · Avanzado investigación cuantitativa",
+      "fijarPrerrequisitos": true,
       "obligatoriaEn": [
         "Doctorado en Educación"
       ],
@@ -1978,8 +1990,7 @@ window.OFERTA = {
           "horario": [],
           "profesores": []
         }
-      ],
-      "fijarPrerrequisitos": true
+      ]
     },
     {
       "id": "c12",
@@ -2344,6 +2355,7 @@ window.OFERTA = {
         "El curso de Probabilidad escolar se desarrolla en dos partes. En la primera parte, se abordan los conceptos, procedimientos, representaciones y fenómenos asociados a la probabilidad, conforme a los Estándares Básicos de Competencias en Matemáticas. Allí, se busca que los estudiantes se apropien del contenido y lo usen para la resolución de problemas contextualizados. En la segunda parte, se proporcionan conceptos y técnicas para la planificación de clases de probabilidad escolar en los diferentes niveles educativos."
       ],
       "prerrequisitos": "Educación General: Precálculo",
+      "fijarPrerrequisitos": true,
       "obligatoriaEn": [
         "Licenciatura en Matemáticas"
       ],
@@ -2360,8 +2372,7 @@ window.OFERTA = {
           ],
           "profesores": []
         }
-      ],
-      "fijarPrerrequisitos": true
+      ]
     },
     {
       "id": "cmwut82svihz",
