@@ -1394,16 +1394,6 @@ window.OFERTA = {
             "p9",
             "p13"
           ]
-        },
-        {
-          "nrc": "87525",
-          "horario": [],
-          "profesores": []
-        },
-        {
-          "nrc": "87526",
-          "horario": [],
-          "profesores": []
         }
       ]
     },
@@ -1459,6 +1449,16 @@ window.OFERTA = {
           "profesores": [
             "p16"
           ]
+        },
+        {
+          "nrc": "87525",
+          "horario": [],
+          "profesores": []
+        },
+        {
+          "nrc": "87526",
+          "horario": [],
+          "profesores": []
         }
       ]
     },
