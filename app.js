@@ -166,6 +166,31 @@ function render() {
   animar = false;
   pintarCupos();
 }
+/* Detalles animados sobre las ilustraciones de manos (posiciones en % de la imagen 1792×768).
+   La imagen no se mueve: solo burbujas, brillos, destellos, arena, gotas o papeles. */
+const FX_MANOS = {
+  quimica: [['burbuja', 56, 44, 0], ['burbuja', 58.5, 46, 1.1], ['burbuja', 55, 47, 2.2], ['burbuja', 57.5, 43, 3.1]],
+  filosofia: [['brillo', 59, 23, 0, 16]],
+  fisica: [['barrido', 57, 2, 0, 43, 48], ['chispa', 55, 26, .4]],
+  historia: [['arena', 56.3, 33, 0], ['arena', 56.3, 33, .45], ['arena', 56.3, 33, .9]],
+  artes: [['gota', 65.6, 10, 0], ['chispa', 52, 18, 1.2]],
+  biologia: [['chispa', 61, 9, 0], ['chispa', 68, 34, .9], ['chispa', 49, 20, 1.7]],
+  infantil: [['chispa', 76, 20, 0], ['chispa', 70, 33, 1.1]],
+  'espanol-filologia': [['chispa', 84, 12, 0], ['chispa', 79, 20, 1]],
+  matematicas: [['chispa', 66, 40, 0], ['chispa', 60, 78, 1.2]],
+  'ms-profundizacion': [['brillo', 68, 13, 0, 9], ['chispa', 72, 7, .8]],
+  'ms-investigacion': [['barrido', 53.5, 10, 0, 13, 32, true]],
+  'esp-innovacion': [['chispa', 66, 14, 0], ['chispa', 57, 28, 1]],
+  'esp-liderazgo': [['brillo', 55, 25, 0, 14], ['chispa', 63, 12, 1]],
+  'ms-matematica': [['chispa', 50, 22, 0], ['chispa', 72, 50, 1.1]],
+  doctorado: [['papel', 52, 45, 0], ['papel', 56, 43, 1.6], ['papel', 49, 47, 3.2]]
+};
+function efectosMano(id) {
+  return (FX_MANOS[id] || []).map(([t, x, y, d, a, b, red]) => {
+    const st = 'left:' + x + '%;top:' + y + '%;animation-delay:' + d + 's' + (a ? ';--a:' + a + '%' : '') + (b ? ';--b:' + b + '%' : '');
+    return '<i class="fx fx-' + t + (red ? ' red' : '') + '" style="' + st + '"></i>';
+  }).join('');
+}
 const tabBtn = (v, l, active) => '<button class="tab' + (active === v ? ' active' : '') + '" onclick="go(\'' + v + '\')">' + l + '</button>';
 function header(active) {
   return '<header class="bar"><div class="row">'
@@ -201,7 +226,7 @@ function renderHomeFolleto() {
 
 function renderPensums() {
   const tarjeta = (p, i) => '<button class="pen-card" style="--c:' + p.color + ';--i:' + i + '" onclick="openPensum(' + jsq(p.id) + ')">'
-    + '<span class="pen-forma" aria-hidden="true">' + '<img src="media/manos/mano-' + p.id + '.webp" alt="" loading="lazy">' + '</span>'
+    + '<span class="pen-forma" aria-hidden="true">' + '<span class="pen-arte"><img src="media/manos/mano-' + p.id + '.webp" alt="" loading="lazy">' + efectosMano(p.id) + '</span>' + '</span>'
     + '<span class="pen-lic">' + esc(p.prefijo) + '</span><span class="pen-nom">' + esc(p.nombre) + '</span>'
     + '<span class="pen-meta">' + (p.meta ? esc(p.meta) : p.sem + ' semestres · ' + p.cr + ' créditos') + '</span>'
     + '<span class="pen-ver">Ver pensum</span></button>';

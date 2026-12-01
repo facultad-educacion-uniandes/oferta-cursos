@@ -115,7 +115,7 @@ html[data-look="folleto"] {
 /* ---------- Pensums ---------- */
 [data-look="folleto"] .pen-card { background: transparent; border: 0; box-shadow: none; padding: 0; overflow: visible; }
 [data-look="folleto"] .pen-card:hover { box-shadow: none; transform: translateY(-4px); }
-[data-look="folleto"] .pen-forma { height: 150px; margin: 0 0 14px; }
+[data-look="folleto"] .pen-forma { --fh: 150px; height: var(--fh); margin: 0 0 14px; }
 [data-look="folleto"] .pen-card:nth-child(3n+1) .pen-forma { border-radius: 50% 50% 0 0 / 60% 60% 0 0; }
 [data-look="folleto"] .pen-card:nth-child(3n+3) .pen-forma { border-radius: 999px; }
 [data-look="folleto"] .pen-lic { font-family: var(--serif); font-size: 1rem; letter-spacing: 0; text-transform: none; color: var(--ink); }
