@@ -201,7 +201,7 @@ function renderHomeFolleto() {
 
 function renderPensums() {
   const tarjeta = (p, i) => '<button class="pen-card" style="--c:' + p.color + ';--i:' + i + '" onclick="openPensum(' + jsq(p.id) + ')">'
-    + '<span class="pen-forma" aria-hidden="true">' + (p.nivel === 'pregrado' ? '<img src="media/manos/mano-' + p.id + '.webp" alt="" loading="lazy">' : '') + '</span>'
+    + '<span class="pen-forma" aria-hidden="true">' + '<img src="media/manos/mano-' + p.id + '.webp" alt="" loading="lazy">' + '</span>'
     + '<span class="pen-lic">' + esc(p.prefijo) + '</span><span class="pen-nom">' + esc(p.nombre) + '</span>'
     + '<span class="pen-meta">' + (p.meta ? esc(p.meta) : p.sem + ' semestres · ' + p.cr + ' créditos') + '</span>'
     + '<span class="pen-ver">Ver pensum</span></button>';
