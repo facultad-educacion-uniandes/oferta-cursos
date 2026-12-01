@@ -249,11 +249,11 @@ function courseCard(c, track, i) {
     const datos = [c.creditos ? c.creditos + (c.creditos === 1 ? ' crédito' : ' créditos') : '', c.modalidad ? (MODLABEL[c.modalidad] || c.modalidad) : ''].filter(Boolean).join(' · ');
     head = (ante ? '<span class="cur-ante">' + ante + '</span>' : '') + h3((c.titulo || '').replace(cbu, '')) + (datos ? '<span class="cur-datos">' + esc(datos) + '</span>' : '') + temasCard + '<span class="cur-ver">Ver curso</span>';
   }
-  return '<button class="card" style="--i:' + Math.min(i, 11) + '" onclick="openCourse(' + jsq(c.id) + ')">'
+  return '<div class="card" style="--i:' + Math.min(i, 11) + '" onclick="openCourse(' + jsq(c.id) + ')" role="button" tabindex="0" onkeydown="teclaTarjeta(event, this)">'
     + '<div class="head">' + head + '</div>'
     + '<div class="imgarea">' + img + reqHtml
     + '<div class="foot">' + secBadge + cuposSpan(c.secciones, 'badge cupos') + '<span class="badge cat">' + (c.categoria === 'pregrado' ? 'PREGRADO' : 'POSGRADO') + '</span></div>'
-    + '</div></button>';
+    + '</div></div>';
 }
 const chip = (l, on, fn) => '<button class="chip' + (on ? ' on' : '') + '" onclick="' + fn + '">' + l + '</button>';
 function filterBar(courses, track) {
@@ -323,9 +323,9 @@ function renderProfes() {
     const n = cursosDe(p.id).length;
     const areas = (p.areas || []).slice(0, 3);   // máximo 3; sin áreas, se muestra el número de cursos
     const ph = p.imagen ? '<img src="' + esc(p.imagen) + '" alt="" loading="lazy">' : '<span class="ini display">' + esc(iniciales(p.nombre)) + '</span>';
-    return '<button class="pcard" style="--i:' + Math.min(i, 11) + '" onclick="openProf(' + jsq(p.id) + ')"><div class="ph">' + ph + '</div>'
+    return '<div class="pcard" style="--i:' + Math.min(i, 11) + '" onclick="openProf(' + jsq(p.id) + ')" role="button" tabindex="0" onkeydown="teclaTarjeta(event, this)"><div class="ph">' + ph + '</div>'
       + '<div><p class="pn display">' + esc(p.nombre) + '</p>' + (p.cargo ? '<p class="pr">' + esc(p.cargo) + '</p>' : '')
-      + (areas.length ? temaChips(areas, false) : (n ? '<p class="pc">' + n + (n === 1 ? ' curso' : ' cursos') + '</p>' : '')) + '</div></button>';
+      + (areas.length ? temaChips(areas, false) : (n ? '<p class="pc">' + n + (n === 1 ? ' curso' : ' cursos') + '</p>' : '')) + '</div></div>';
   }).join('');
   app.innerHTML = header('profes') + '<div class="wrap' + entra() + '">'
     + '<div class="sechead"><h2 class="display">' + encabezado('Profes de la Facu', 'Profes de la <em>Facu</em>') + '</h2><p>' + profes.length + ' profesores</p></div>'
@@ -364,7 +364,9 @@ function closeDrawer(instantaneo) {
 }
 // Temas: la misma lista (O.temas) etiqueta a profes (p.areas) y cursos (c.temas); tocar uno muestra todo lo relacionado
 const temasDe = (x) => (x.areas || x.temas || []).slice(0, 3);
-const temaChips = (lista, tocar) => lista.length ? '<div class="pareas' + (tocar ? ' tocar' : '') + '">' + lista.map(t => tocar ? '<button onclick="openTema(' + esc(jsq(t)) + ')">' + esc(t) + '</button>' : '<span>' + esc(t) + '</span>').join('') + '</div>' : '';
+// Las tarjetas no son <button> (adentro van los botones de tema): Enter o espacio las abren como un botón
+function teclaTarjeta(e, el) { if ((e.key === 'Enter' || e.key === ' ') && e.target === el) { e.preventDefault(); el.click(); } }
+const temaChips = (lista, tocar) => lista.length ? '<div class="pareas' + (tocar ? ' tocar' : '') + '">' + lista.map(t => '<button type="button" onclick="event.stopPropagation();openTema(' + esc(jsq(t)) + ')">' + esc(t) + '</button>').join('') + '</div>' : '';
 function openTema(t) {
   const cursos = CURSOS.filter(c => (c.temas || []).includes(t));
   const profes = PROFS.filter(p => (p.areas || []).includes(t) && cursosDe(p.id).length);
