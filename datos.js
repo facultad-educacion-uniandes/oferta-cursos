@@ -3021,7 +3021,7 @@ window.OFERTA = {
       "id": "p15",
       "nombre": "Ana Maria Velasquez Niño",
       "cargo": "Profesora Titular",
-      "imagen": "media/prof-p15-taller.webp",
+      "imagen": "media/prof-p15-evento.webp",
       "areas": [
         "Bienestar y socioemocional",
         "Ciudadanía y democracia",
