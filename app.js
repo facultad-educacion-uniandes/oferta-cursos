@@ -318,7 +318,8 @@ function renderPosgrado() {
 }
 const iniciales = (n) => n.split(' ').slice(0, 2).map(w => w[0] || '').join('');
 function renderProfes() {
-  const profes = PROFS.filter(p => cursosDe(p.id).length);   // solo quienes dictan algún curso visible en el periodo
+  const profes = PROFS.filter(p => cursosDe(p.id).length)   // solo quienes dictan algún curso visible en el periodo
+    .sort((a, b) => a.nombre.localeCompare(b.nombre, 'es', { sensitivity: 'base' }));   // orden alfabético
   const cards = profes.map((p, i) => {
     const n = cursosDe(p.id).length;
     const areas = (p.areas || []).slice(0, 3);   // máximo 3; sin áreas, se muestra el número de cursos
