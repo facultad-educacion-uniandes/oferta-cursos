@@ -3232,7 +3232,7 @@ window.OFERTA = {
     {
       "id": "pmwut82suzys",
       "nombre": "Irma Alicia Flores Hinojos",
-      "imagen": "media/prof-irma.webp",
+      "imagen": "media/prof-irma-2.webp",
       "areas": [
         "Práctica docente",
         "Investigación educativa",
