@@ -38,12 +38,23 @@ html[data-look="folleto"] {
 
 /* ---------- Barra superior ---------- */
 [data-look="folleto"] header.bar { background: rgba(247,244,236,.92); border-bottom: 1.5px solid var(--ink); }
-[data-look="folleto"] .brand .b1 { font-family: var(--serif); font-weight: 700; font-size: 1.7rem; }
-[data-look="folleto"] .brand .b2 { font-family: var(--serif); font-style: italic; color: #555; }
+[data-look="folleto"] .brand { align-items: center; gap: 0; }
+[data-look="folleto"] .brand .b1 { font-family: var(--serif); font-style: italic; font-weight: 700; font-size: 2rem; line-height: 1; color: var(--blue); letter-spacing: -.01em; }
+[data-look="folleto"] .brand .b2 { display: none; }
+/* las formas del folleto, en miniatura, junto a la palabra */
+[data-look="folleto"] .brand .b-formas { display: inline-flex; align-items: flex-end; gap: 3px; margin: 0 16px 0 8px; align-self: flex-end; padding-bottom: 6px; }
+[data-look="folleto"] .brand .b-formas i { width: 9px; height: 9px; transition: transform .3s cubic-bezier(.16,1,.3,1); }
+[data-look="folleto"] .brand .b-formas i:nth-child(1) { background: var(--red); border-radius: 50%; }
+[data-look="folleto"] .brand .b-formas i:nth-child(2) { background: var(--yellow); border-radius: 9px 9px 0 0; }
+[data-look="folleto"] .brand .b-formas i:nth-child(3) { background: var(--verde); }
+[data-look="folleto"] .brand:hover .b-formas i { transform: translateY(-3px); }
+[data-look="folleto"] .brand:hover .b-formas i:nth-child(2) { transition-delay: .05s; } [data-look="folleto"] .brand:hover .b-formas i:nth-child(3) { transition-delay: .1s; }
+[data-look="folleto"] .brand .b-logo { display: block; height: 34px; width: auto; padding-left: 16px; border-left: 1.5px solid var(--linea); }
 [data-look="folleto"] .tab { background: none; color: var(--ink); font-family: var(--sans); font-weight: 600; font-size: .85rem; letter-spacing: 0; border-radius: 0; padding: 8px 2px; margin: 0 8px; border-bottom: 2px solid transparent; }
 [data-look="folleto"] .tab:hover { background: none; border-bottom-color: var(--linea); }
 [data-look="folleto"] .tab.active, [data-look="folleto"] .tab.active:hover { background: none; color: var(--ink); border-bottom-color: var(--red); }
-@media (max-width: 640px) { [data-look="folleto"] .tab { margin: 0 3px; font-size: .74rem; } [data-look="folleto"] .brand .b1 { font-size: 1.3rem; } }
+@media (max-width: 640px) { [data-look="folleto"] .tab { margin: 0 3px; font-size: .74rem; } [data-look="folleto"] .brand .b1 { font-size: 1.45rem; } [data-look="folleto"] .brand .b-logo, [data-look="folleto"] .brand .b-formas { display: none; } }
+@media (min-width: 641px) and (max-width: 900px) { [data-look="folleto"] .brand .b-logo { height: 28px; } }
 
 /* ---------- Encabezados, buscador y filtros ---------- */
 [data-look="folleto"] .sechead h2 { font-family: var(--serif); font-weight: 700; font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1; letter-spacing: -.01em; }

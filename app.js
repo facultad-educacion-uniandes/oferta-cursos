@@ -169,7 +169,7 @@ function render() {
 const tabBtn = (v, l, active) => '<button class="tab' + (active === v ? ' active' : '') + '" onclick="go(\'' + v + '\')">' + l + '</button>';
 function header(active) {
   return '<header class="bar"><div class="row">'
-    + '<button class="brand" onclick="go(\'home\')"><span class="b1 display">Cursos</span><span class="b2 display">Facultad de Educación</span></button>'
+    + '<button class="brand" onclick="go(\'home\')" aria-label="Cursos · Facultad de Educación, Universidad de los Andes · Inicio"><span class="b1 display">Cursos</span><span class="b-formas" aria-hidden="true"><i></i><i></i><i></i></span><span class="b2 display">Facultad de Educación</span><img class="b-logo" src="assets/logo-uniandes-educacion.webp" alt="" width="491" height="120"></button>'
     + '<div class="tabs">' + tabBtn('pregrado', 'Pregrado', active) + tabBtn('posgrado', 'Posgrado', active) + tabBtn('profes', 'Profes', active) + tabBtn('pensums', 'Pensums', active) + '</div>'
     + '</div></header>';
 }

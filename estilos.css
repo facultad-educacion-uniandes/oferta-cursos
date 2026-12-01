@@ -47,6 +47,7 @@ header.bar{ position:sticky; top:0; z-index:30; background:rgba(255,255,255,.9);
 .brand{ display:flex; align-items:baseline; gap:12px; border:none; background:none; padding:0; }
 .brand .b1{ font-family:'Solway',serif; font-weight:800; font-size:1.9rem; line-height:1; }
 .brand .b2{ font-family:'Solway',serif; color:#555; font-size:1rem; }
+.brand .b-formas, .brand .b-logo{ display:none; }   /* solo en el look folleto */
 .tabs{ display:flex; gap:8px; }
 .tab{ border:none; border-radius:9999px; padding:8px 18px; font-family:'Solway',serif; font-weight:800; letter-spacing:.12em; font-size:.8rem; background:#f2f2f2; color:#333; transition:background .2s, color .2s, transform .2s; white-space:nowrap; }
 .tab:hover{ background:#e4e4e4; }
