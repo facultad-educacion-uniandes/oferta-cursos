@@ -2834,7 +2834,10 @@ window.OFERTA = {
         "Liderazgo y política educativa"
       ],
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/hans-cabra",
-      "bio": []
+      "bio": [
+        "Obtuvo su doctorado en Liderazgo Educativo y Estudios de Política con una beca Fulbright en la Universidad de Vermont (UVM), además es magíster en Gobierno de la Universidad de los Andes, y politólogo y egresado del programa de Francés de Middlebury College (Vermont), de donde se graduó con honores cum laude.",
+        "Inspirado por el análisis de la pobreza y la desigualdad social, ha enfocado su investigación en cómo el acceso a bienes básicos —como una lavadora, un computador o internet— puede mejorar el rendimiento académico y la calidad de vida de niñas, niños y jóvenes en Colombia."
+      ]
     },
     {
       "id": "p15",
@@ -2842,16 +2845,14 @@ window.OFERTA = {
       "cargo": "Profesora Titular",
       "imagen": "media/prof-15.webp",
       "areas": [
-        "Educación inicial",
-        "Calidad de las interacciones",
-        "Medición de la calidad educativa"
+        "Aprendizaje socioemocional",
+        "Competencias ciudadanas",
+        "Clima de aula y bienestar docente"
       ],
       "linkedin": "https://co.linkedin.com/in/ana-velasquez-phd",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/ana-maria-velasquez",
       "bio": [
-        "Profesora Titular y codirectora del grupo de investigación Educación para la primera infancia. Es Psicóloga de la Universidad de los Andes, obtuvo su doctorado en la Escuela de Educación de la Universidad de Pittsburgh (EE.UU.) y tiene una Maestría en Psicología y Educación y una especialización en Estudios Latinoamericanos de la misma institución.",
-        "Su área de experticia está en la Educación Inicial. Tiene una larga experiencia documentando la calidad de las interacciones y es reconocida por su liderazgo en los procesos de evaluación y medición de la calidad de la educación inicial y el desarrollo infantil en Colombia y América Latina. Dirigió la medición nacional de la calidad de la educación inicial de Colombia y ha codirigido las evaluaciones de los programas de desarrollo profesional de aeioTU.",
-        "A través de sus publicaciones y de proyectos financiados por entidades externas a la Universidad, ha contribuido al mejoramiento de la educación inicial en el país y al debate sobre la medición de la calidad de la educación inicial en la región. En la Universidad de los Andes se ha desempeñado como Vicedecana de la Facultad de Educación, Directora Académica de la Facultad de Ciencias Sociales y Directora de posgrados de Psicología."
+        "Ana María es profesora titular y directora del grupo de investigación Educación, desarrollo y convivencia. Sus áreas de interés en investigación se enfocan en comprender cómo se desarrollan competencias sociales, emocionales y ciudadanas en diferentes contextos educativos. En particular, ha trabajado en el diseño, implementación y evaluación de programas de aprendizaje socioemocional y en formación inicial de docentes. Su investigación más reciente incluye estudios cuantitativos que examinan las relaciones entre el clima de aula, el desarrollo social y emocional, y el bienestar docente."
       ]
     },
     {
@@ -2914,7 +2915,11 @@ window.OFERTA = {
       ],
       "linkedin": "https://co.linkedin.com/in/carolina-maldonado-carre%C3%B1o-370856379",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/carolina-maldonado",
-      "bio": []
+      "bio": [
+        "Profesora Titular y codirectora del grupo de investigación Educación para la primera infancia. Es Psicóloga de la Universidad de los Andes, obtuvo su doctorado en la Escuela de Educación de la Universidad de Pittsburgh (EE.UU.) y tiene una Maestría en Psicología y Educación y una especialización en Estudios Latinoamericanos de la misma institución.",
+        "Su área de experticia está en la Educación Inicial. Tiene una larga experiencia documentando la calidad de las interacciones y es reconocida por su liderazgo en los procesos de evaluación y medición de la calidad de la educación inicial y el desarrollo infantil en Colombia y América Latina. Dirigió la medición nacional de la calidad de la educación inicial de Colombia y ha codirigido las evaluaciones de los programas de desarrollo profesional de aeioTU.",
+        "A través de sus publicaciones y de proyectos financiados por entidades externas a la Universidad, ha contribuido al mejoramiento de la educación inicial en el país y al debate sobre la medición de la calidad de la educación inicial en la región. En la Universidad de los Andes se ha desempeñado como Vicedecana de la Facultad de Educación, Directora Académica de la Facultad de Ciencias Sociales y Directora de posgrados de Psicología."
+      ]
     },
     {
       "id": "p10",
@@ -3023,8 +3028,7 @@ window.OFERTA = {
       "nombre": "Julian Patricio Mariño Von Hildebrand",
       "cargo": "Profesor Asociado",
       "bio": [
-        "Obtuvo su doctorado en Liderazgo Educativo y Estudios de Política con una beca Fulbright en la Universidad de Vermont (UVM), además es magíster en Gobierno de la Universidad de los Andes, y politólogo y egresado del programa de Francés de Middlebury College (Vermont), de donde se graduó con honores cum laude.",
-        "Inspirado por el análisis de la pobreza y la desigualdad social, ha enfocado su investigación en cómo el acceso a bienes básicos —como una lavadora, un computador o internet— puede mejorar el rendimiento académico y la calidad de vida de niñas, niños y jóvenes en Colombia."
+        "Matemático con maestría en este mismo campo de la Universidad de los Andes; candidato a doctor en el Instituto de Lógica y Fundamentos de la Matemática de la Universidad Albert Ludwig de Friburgo, Alemania, con posdoctorado en el Instituto Tecnológico Israelí, Technion, de Haifa. Desde 2015 ocupa el cargo de director del Centro de Evaluación y Medición. Tiene más de veinticinco años de experiencia como consultor en temas de evaluación de programas y políticas de gobierno y es especialista en evaluación educativa. Fue director de Evaluación en el Instituto Colombiano para la Evaluación de la Educación (Icfes) entre 2007 y 2015."
       ]
     },
     {
