@@ -2976,7 +2976,7 @@ window.OFERTA = {
       "id": "p18",
       "nombre": "Isabel Tejada",
       "cargo": "Profesora Asociada",
-      "imagen": "media/prof-18.webp",
+      "imagen": "media/prof-p18-taller.webp",
       "areas": [
         "Inteligencia artificial",
         "Bienestar y socioemocional",
@@ -3006,7 +3006,7 @@ window.OFERTA = {
       "id": "p16",
       "nombre": "Hans Walter Cabra Hernandez",
       "cargo": "Profesor Asistente",
-      "imagen": "media/prof-16.webp",
+      "imagen": "media/prof-p16-taller.webp",
       "areas": [
         "Política y liderazgo",
         "Investigación educativa"
@@ -3021,7 +3021,7 @@ window.OFERTA = {
       "id": "p15",
       "nombre": "Ana Maria Velasquez Niño",
       "cargo": "Profesora Titular",
-      "imagen": "media/prof-15.webp",
+      "imagen": "media/prof-p15-taller.webp",
       "areas": [
         "Bienestar y socioemocional",
         "Ciudadanía y democracia",
@@ -3037,7 +3037,7 @@ window.OFERTA = {
       "id": "p14",
       "nombre": "Paula Bibiana Garcia Cardona",
       "cargo": "Profesora Asociada",
-      "imagen": "media/prof-14.webp",
+      "imagen": "media/prof-p14-taller.webp",
       "areas": [
         "Aprendizaje y desarrollo",
         "Diversidad e interculturalidad"
@@ -3068,7 +3068,7 @@ window.OFERTA = {
       "id": "p12",
       "nombre": "Jose Dario Herrera Gonzalez",
       "cargo": "Profesor Asociado",
-      "imagen": "media/prof-12.webp",
+      "imagen": "media/prof-p12-taller.webp",
       "areas": [
         "Currículo y pedagogía",
         "Investigación educativa"
@@ -3082,7 +3082,7 @@ window.OFERTA = {
       "id": "p11",
       "nombre": "Carolina Maldonado Carreño",
       "cargo": "Profesora Titular",
-      "imagen": "media/prof-11.webp",
+      "imagen": "media/prof-p11-taller.webp",
       "areas": [
         "Educación inicial",
         "Evaluación educativa",
@@ -3100,7 +3100,7 @@ window.OFERTA = {
       "id": "p10",
       "nombre": "Gary Alberto Cifuentes Alvarez",
       "cargo": "Profesor Asociado",
-      "imagen": "media/prof-10.webp",
+      "imagen": "media/prof-p10-taller.webp",
       "areas": [
         "Innovación educativa",
         "Evaluación educativa",
@@ -3118,7 +3118,7 @@ window.OFERTA = {
       "id": "p9",
       "nombre": "Mariana Tafur",
       "cargo": "Profesora Asociada",
-      "imagen": "media/prof-9.webp",
+      "imagen": "media/prof-p9-taller.webp",
       "areas": [
         "Matemáticas y STEM",
         "Evaluación educativa",
@@ -3152,7 +3152,7 @@ window.OFERTA = {
       "id": "p7",
       "nombre": "Nancy Palacios Mena",
       "cargo": "Profesora Asociada",
-      "imagen": "media/prof-7.webp",
+      "imagen": "media/prof-p7-taller.webp",
       "areas": [
         "Currículo y pedagogía",
         "Práctica docente",
@@ -3168,7 +3168,7 @@ window.OFERTA = {
       "id": "p6",
       "nombre": "Eduardo Escallon Largacha",
       "cargo": "Profesor Asociado",
-      "imagen": "media/prof-6.webp",
+      "imagen": "media/prof-p6-taller.webp",
       "areas": [
         "Currículo y pedagogía",
         "Educación inicial",
@@ -3186,7 +3186,7 @@ window.OFERTA = {
       "id": "p5",
       "nombre": "Jorge Grant Baxter",
       "cargo": "Profesor Asociado",
-      "imagen": "media/prof-5.webp",
+      "imagen": "media/prof-p5-taller.webp",
       "areas": [
         "Política y liderazgo",
         "Ciudadanía y democracia"
@@ -3221,7 +3221,7 @@ window.OFERTA = {
       "id": "p1",
       "nombre": "Edwin Giovanni Ussa Valderrama",
       "cargo": "Profesor de Cátedra",
-      "imagen": "media/prof-edwin.webp",
+      "imagen": "media/prof-p1-taller.webp",
       "areas": [
         "Política y liderazgo",
         "Investigación educativa"
@@ -3234,7 +3234,7 @@ window.OFERTA = {
       "id": "pmwut82suzys",
       "nombre": "Irma Alicia Flores Hinojos",
       "cargo": "Profesora Asociada",
-      "imagen": "media/prof-irma-2.webp",
+      "imagen": "media/prof-pmwut82suzys-taller.webp",
       "areas": [
         "Práctica docente",
         "Investigación educativa",
@@ -3248,6 +3248,7 @@ window.OFERTA = {
       "id": "pmwut82svp48",
       "nombre": "Alvaro Andres Pinzon Ricaurte",
       "cargo": "Profesor Asociado",
+      "imagen": "media/prof-pmwut82svp48-taller.webp",
       "bio": []
     },
     {
