@@ -118,3 +118,4 @@ body.admin { margin: 0; background: var(--fondo-alt); color: var(--tinta); font-
 .ad-modal-caja summary { cursor: pointer; font-size: 15px; }
 .ad-modal-caja ul { margin: 8px 0 0; padding-left: 20px; font-size: 14px; max-height: 220px; overflow-y: auto; }
 .ad-modal-botones { display: flex; gap: 10px; justify-content: flex-end; margin-top: 6px; }
+.ad-nota { display: block; margin-top: 8px; color: #666; font-size: 12.5px; }

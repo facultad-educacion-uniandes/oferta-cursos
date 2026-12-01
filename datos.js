@@ -1196,7 +1196,9 @@ window.OFERTA = {
         "-Evaluación del desempeño.",
         "El curso combina estudios de caso, ejercicios prácticos y trabajo colaborativo para asegurar que los participantes puedan aplicar lo aprendido directamente en sus contextos institucionales."
       ],
-      "observaciones": "CONCENTRACIÓN EN LIDERAZGO Y POLÍTICA EDUCATIVA",
+      "concentraciones": [
+        "Liderazgo y Política Educativa"
+      ],
       "obligatoriaEn": [],
       "electivaEn": [
         "Todos los posgrados"
@@ -1231,7 +1233,9 @@ window.OFERTA = {
       "descripcion": [
         "Este curso ofrece una mirada introductoria y crítica al campo de estudios sobre educación y conflicto armado, explorando la relación entre la violencia, los sistemas educativos y las oportunidades de construcción de paz. A partir del contexto colombiano y de debates internacionales, el curso examina: ¿Cómo se garantiza el derecho a la educación en contextos marcados por la violencia? y ¿Cómo la educación puede contribuir a la construcción de paz? El curso se estructura alrededor de los conceptos centrales del campo, el análisis de experiencias educativas en medio del conflicto y las posibilidades de una educación para la paz, con énfasis en los ejes de redistribución, reconocimiento, representación y reconciliación en el contexto colombiano actual"
       ],
-      "observaciones": "CONCENTRACIÓN EN BIENESTAR, CONVIVENCIA Y JUSTICIA SOCIAL",
+      "concentraciones": [
+        "Bienestar, Convivencia y Justicia Social"
+      ],
       "obligatoriaEn": [],
       "electivaEn": [
         "Todos los posgrados"
@@ -1268,7 +1272,9 @@ window.OFERTA = {
         "Objetivos del curso",
         "El curso busca generar una reflexión crítica acerca de lo que es y de lo que implica la búsqueda de la generación de pensamiento crítico por medio de la educación, y de la variedad de enfoques existentes y de las herramientas que proponen. Asimismo, busca que los estudiantes construyan algunas herramientas propias que les ayuden a promover y/o estudiar la promoción de pensamiento crítico en pedagogía."
       ],
-      "observaciones": "CONCENTRACIÓN EN INNOVACIÓN CURRICULAR Y PEDAGÓGICA",
+      "concentraciones": [
+        "Innovación Curricular y Pedagógica"
+      ],
       "obligatoriaEn": [],
       "electivaEn": [
         "Todos los posgrados"
@@ -1302,7 +1308,9 @@ window.OFERTA = {
       "modalidad": "PRESENCIAL",
       "imagen": "media/course-58.webp",
       "descripcion": [],
-      "observaciones": "CONCENTRACIÓN EN DESARROLLO Y EDUCACIÓN INICIAL",
+      "concentraciones": [
+        "Desarrollo y Educación Inicial"
+      ],
       "obligatoriaEn": [],
       "electivaEn": [
         "Todos los posgrados"
@@ -2589,7 +2597,6 @@ window.OFERTA = {
     {
       "id": "cmwut82swire",
       "titulo": "DESARROLLO HUMANO Y EDUCACIÓN",
-      "titulo2": "Desarrollo y Educación Inicial e Innvocación Curricular y Pedagógica",
       "categoria": "posgrado",
       "tipo": "MS",
       "codigo": "EDUC-4118",
@@ -2599,6 +2606,10 @@ window.OFERTA = {
       "imagen": "media/curso-educ-4118.webp",
       "descripcion": [
         "Las últimas dos décadas de investigación en varias disciplinas han cambiado nuestra comprensión del desarrollo humano. Hoy las evidencias indican que los diferentes dominios del desarrollo (social, emocional, cognitivo) están entrelazados: la expresión de nuestra estructura genética y una parte significativa del desarrollo de nuestro cerebro dependen de nuestras experiencias en el mundo y de las relaciones que establecemos a lo largo de la vida. También sabemos que el aprendizaje puede promoverse efectivamente en ambientes enriquecidos y estimulantes en los que priman las relaciones de cuidado con apoyo emocional y social. Uno de los retos que hoy tenemos es incorporar ese conocimiento a las prácticas, programas y políticas educativas para asegurar que todos los niños y jóvenes puedan desarrollar plenamente su potencial. Tanto los psicólogos como los profesores son fundamentales en la creación de ambientes educativos en los que se use e incorpore lo que indica la evidencia para asegurar el desarrollo de todos los niños y jóvenes. Por esta razón, en este curso los estudiantes de educación conocerán y comprenderán los principales resultados de la investigación en desarrollo humano para que puedan incorporarlos a su práctica docente y construir ambientes de aprendizaje efectivos. De la misma manera, los estudiantes de otras disciplinas podrán aproximarse a los retos pedagógicos que les plantea el desarrollo y aportar a la calidad de los procesos de enseñanza y aprendizaje. Antes que aprender una secuencia de logros en el desarrollo, el curso está diseñado para pensar el desarrollo y su relación con el aprendizaje y la práctica docente. Este es un curso interdisciplinario, en el que la convergencia de dos de las disciplinas centrales a las ciencias del desarrollo humano aporta a la formación de los estudiantes."
+      ],
+      "concentraciones": [
+        "Desarrollo y Educación Inicial",
+        "Innovación Curricular y Pedagógica"
       ],
       "obligatoriaEn": [],
       "electivaEn": [],
@@ -2623,7 +2634,6 @@ window.OFERTA = {
       "id": "cmwut82swgoy",
       "oculto": true,
       "titulo": "EDUCACIÓN PROPIA, INTERCULTURAL Y ANTIRRACISTA",
-      "titulo2": "Innovación Curricular y Pedagógica",
       "categoria": "posgrado",
       "tipo": "MS",
       "track": "profundizacion",
@@ -2636,6 +2646,9 @@ window.OFERTA = {
         "Este curso explora críticamente las relaciones entre educación, cultura, poder y justicia social en contextos diversos. A partir de los aportes de los pueblos indígenas, afrodescendientes y otras comunidades históricamente marginadas, analiza las bases conceptuales y políticas de la educación propia, la interculturalidad y las pedagogías antirracistas. Los estudiantes examinarán cómo los sistemas educativos pueden reproducir o transformar desigualdades, y desarrollarán propuestas pedagógicas, curriculares e investigativas orientadas al reconocimiento de la diversidad, el diálogo de saberes, la equidad y la construcción de sociedades más democráticas e inclusivas en Colombia y América Latina."
       ],
       "observaciones": "Curso exclusivo para estudiantes del Convenio Chocó (Maestría en Educación – Profundización).",
+      "concentraciones": [
+        "Innovación Curricular y Pedagógica"
+      ],
       "obligatoriaEn": [],
       "electivaEn": [],
       "secciones": [
@@ -2658,7 +2671,6 @@ window.OFERTA = {
     {
       "id": "cmwut82sxxgd",
       "titulo": "BIENESTAR Y APRENDIZAJE SOCIOEMOCIONAL",
-      "titulo2": "Bienestar, Convivencia y Justicia Social",
       "categoria": "posgrado",
       "tipo": "MS",
       "codigo": "EDUC-4127",
@@ -2669,6 +2681,9 @@ window.OFERTA = {
       "descripcion": [
         "Este curso aborda el bienestar como una condición que se construye en la relación entre personas, prácticas y condiciones institucionales. El curso parte de una pregunta central: ¿qué hace posible que estudiantes, docentes, líderes y comunidades florezcan y aprendan juntos? A partir del modelo de demandas y recursos laborales, el curso analiza cómo las demandas del trabajo educativo interactúan con los recursos personales de cada docente y con los recursos institucionales disponibles. Desde allí, se examina el bienestar en cuatro niveles: el de los estudiantes, el de los docentes, el de los líderes y el del colectivo.",
         "El curso combina marco conceptual, evidencia empírica sobre programas de aprendizaje socioemocional y prácticas de cuidado de sí mismo y de otros. Las prácticas individuales de autocuidado se abordan siempre junto con las condiciones institucionales que las sostienen. Al final, cada participante podrá diseñar una propuesta de plan de acción o de intervención, basada en evidencia, para promover su propio bienestar y el de su comunidad educativa."
+      ],
+      "concentraciones": [
+        "Bienestar, Convivencia y Justicia Social"
       ],
       "obligatoriaEn": [],
       "electivaEn": [],
@@ -2691,7 +2706,6 @@ window.OFERTA = {
     {
       "id": "cmwut82sx2xs",
       "titulo": "EDUCACIÓN EN EMERGENCIAS",
-      "titulo2": "Liderazgo y Política Educativa e Innovación Currícular y Pedagógica",
       "categoria": "posgrado",
       "tipo": "MS",
       "codigo": "EDUC-4128",
@@ -2703,6 +2717,10 @@ window.OFERTA = {
         "La educación es un derecho humano fundamental que debe garantizarse en todas las circunstancias, sobre todo, en situaciones de crisis y emergencias. Sin embargo, los conflictos armados, los desastres socio naturales, la crisis climática y los desplazamientos forzados interrumpen cada año la escolaridad de millones de niños, niñas y jóvenes en el mundo. Muchas de estas emergencias se prolongan durante años. En estos contextos, la escuela puede ser un espacio de protección y cuidado, pero también puede reproducir exclusiones y riesgos.",
         "Desde una perspectiva comparada y sistémica, este curso ofrece una mirada introductoria al campo de la educación en emergencias. Pone en diálogo textos, marcos normativos y debates clave con experiencias del contexto colombiano y latinoamericano, en particular las de los territorios rurales y étnicos. Guiaremos nuestras reflexiones a partir de las preguntas: ¿Cómo pueden los sistemas educativos prepararse, responder y recuperarse sin perder de vista la calidad, la pertinencia y la protección? Y, ¿cuáles son los alcances y los límites de la respuesta humanitaria frente a las agendas de desarrollo, paz y justicia social?",
         "Para esto, tomaremos una definición amplia del sistema educativo. Esta definición vincula lo que ocurre en el aula y en la comunidad escolar con las decisiones de las autoridades educativas, la cooperación internacional, el sistema humanitario, la sociedad civil y las autoridades étnicas y comunitarias."
+      ],
+      "concentraciones": [
+        "Innovación Curricular y Pedagógica",
+        "Liderazgo y Política Educativa"
       ],
       "obligatoriaEn": [],
       "electivaEn": [],
@@ -2725,7 +2743,6 @@ window.OFERTA = {
     {
       "id": "cmwut82sx1nx",
       "titulo": "MENTALIDAD DE CRECIMIENTO PARA LIDERES",
-      "titulo2": "Liderazgo y Política Educativa y Bienestar, Convivencia y Justicia Social",
       "categoria": "posgrado",
       "tipo": "MS",
       "codigo": "EDUC-4129",
@@ -2735,6 +2752,10 @@ window.OFERTA = {
       "imagen": "media/curso-educ-4129.webp",
       "descripcion": [
         "Todas las personas somos líderes. Liderar no depende de un cargo ni de un contexto específico, es una habilidad que se desarrolla y se fortalece con la práctica, ya sea en un aula, en una institución, en una organización, en un equipo o en la vida cotidiana. Esta materia parte de esa premisa y de una idea sencilla: la mentalidad de quien lidera se contagia. Lo que creemos sobre el talento, el esfuerzo y el error se nota en cómo damos retroalimentación, cómo reaccionamos cuando algo sale mal y qué conversaciones nos permitimos tener. Por eso invitamos a las y los estudiantes de la maestría a examinar su propia mentalidad con rigor y honestidad, y a comprender cómo influye en las personas y comunidades con las que trabajan. A lo largo del curso estudiaremos la mentalidad fija y la mentalidad de crecimiento, la seguridad psicológica como condición para que los equipos aprendan, la confianza como base del liderazgo, la empatía como una habilidad que se entrena, el error y la lucha productiva como motores de aprendizaje, la retroalimentación que impulsa el crecimiento, las conversaciones que abren o cierran posibilidades y el liderazgo frente a los cambios y los retos que se presentan. La materia combina lecturas y marcos teóricos con actividades vivenciales, análisis de casos y espacios de reflexión, y se articula con trabajos aplicados a contextos reales, en los que cada estudiante diagnostica, diseña e implementa estrategias en su propia institución, organización o equipo. Al finalizar, cada participante cuenta con herramientas concretas y un plan de acción fundamentado para liderar desde la mentalidad de crecimiento, sin importar el contexto en el que se mueva."
+      ],
+      "concentraciones": [
+        "Bienestar, Convivencia y Justicia Social",
+        "Liderazgo y Política Educativa"
       ],
       "obligatoriaEn": [],
       "electivaEn": [],

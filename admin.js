@@ -21,7 +21,8 @@
     ["Maestrías", ["Maestría en Educación – Profundización (virtual)", "Maestría en Educación – Profundización (semipresencial)", "Maestría en Educación – Investigación (semipresencial)", "Maestría en Educación Matemática"]],
     ["Doctorado", ["Doctorado en Educación"]]
   ];
-  const CAMPOS_CURSO = ["id", "oculto", "titulo", "titulo2", "categoria", "tipo", "track", "codigo", "creditos", "semanas", "modalidad", "imagen", "descripcion", "prerrequisitos", "fijarPrerrequisitos", "correquisitos", "observaciones", "obligatoriaEn", "electivaEn", "secciones"];
+  const CONCENTRACIONES = ["Bienestar, Convivencia y Justicia Social", "Desarrollo y Educación Inicial", "Innovación Curricular y Pedagógica", "Liderazgo y Política Educativa"];
+  const CAMPOS_CURSO = ["id", "oculto", "titulo", "titulo2", "categoria", "tipo", "track", "codigo", "creditos", "semanas", "modalidad", "imagen", "descripcion", "prerrequisitos", "fijarPrerrequisitos", "correquisitos", "observaciones", "concentraciones", "obligatoriaEn", "electivaEn", "secciones"];
   const CAMPOS_PROFE = ["id", "oculto", "nombre", "cargo", "imagen", "bio"];
 
   const LS = (() => { try { localStorage.setItem("__t", "1"); localStorage.removeItem("__t"); return localStorage; } catch (e) { return null; } })();
@@ -378,6 +379,26 @@
     g2.appendChild(campo("Correquisitos", texto(c.correquisitos, (v) => { c.correquisitos = v; }, { area: true, bajo: true, repintar: false }), "Déjalo vacío si no aplica.", true));
     g2.appendChild(campo("Observaciones / restricciones", texto(c.observaciones, (v) => { c.observaciones = v; }, { area: true, bajo: true, repintar: false }), null, true));
     f.appendChild(g2);
+
+    if (c.categoria === "posgrado" || (c.concentraciones || []).length) {
+      f.insertAdjacentHTML("beforeend", `<p class="ad-seccion">Concentraciones a las que aplica</p>`);
+      const cc = document.createElement("div");
+      cc.className = "ad-checks";
+      [...CONCENTRACIONES, ...(c.concentraciones || []).filter((x) => !CONCENTRACIONES.includes(x))].forEach((x) => {
+        const l = document.createElement("label");
+        l.innerHTML = `<input type="checkbox" ${(c.concentraciones || []).includes(x) ? "checked" : ""}> ${esc(x)}`;
+        l.querySelector("input").addEventListener("change", (e) => {
+          const v = (c.concentraciones || []).filter((y) => y !== x);
+          if (e.target.checked) v.push(x);
+          v.sort((a, b) => CONCENTRACIONES.indexOf(a) - CONCENTRACIONES.indexOf(b));
+          if (v.length) c.concentraciones = v; else delete c.concentraciones;
+          cambio(false);
+        });
+        cc.appendChild(l);
+      });
+      f.appendChild(cc);
+      f.insertAdjacentHTML("beforeend", `<small class="ad-nota">Se muestra en la tarjeta, debajo del nombre, y en la ficha del curso. No la escribas en la segunda línea del nombre.</small>`);
+    }
 
     f.insertAdjacentHTML("beforeend", `<p class="ad-seccion">Obligatoria o electiva por programa</p>`);
     const dos = document.createElement("div");

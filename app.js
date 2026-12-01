@@ -239,7 +239,8 @@ function courseCard(c, track, i) {
   if (notaComun) reqHtml = reqHtml ? reqHtml.replace('<div class="reqs">', () => '<div class="reqs"><span class="badge nota">' + esc(notaComun.toUpperCase()) + '</span>') : '<div class="reqs"><span class="badge nota">' + esc(notaComun.toUpperCase()) + '</span></div>';
   const secBadge = c.secciones.length > 1 ? '<span class="badge sec">' + c.secciones.length + ' secc.</span>' : '';
   const img = c.imagen ? '<img src="' + esc(c.imagen) + '" alt="" loading="lazy">' : '';
-  const h3 = (t) => '<h3 class="display">' + esc(tit(t)) + (c.titulo2 ? '<br>' + esc(tit(c.titulo2)) : '') + '</h3>';
+  const conc = (c.concentraciones || []).length ? '<span class="conc">' + (c.concentraciones.length > 1 ? 'Concentraciones: ' : 'Concentración: ') + esc(c.concentraciones.join(' · ')) + '</span>' : '';
+  const h3 = (t) => '<h3 class="display">' + esc(tit(t)) + (c.titulo2 ? '<br>' + esc(tit(c.titulo2)) : '') + '</h3>' + conc;
   let head = h3(c.titulo);
   if (FOLLETO) {   // mismo orden que las tarjetas de pensum: antetítulo, nombre, datos, enlace
     const cbu = /^CBU\s*-\s*/i;
@@ -390,10 +391,12 @@ function openCourse(id) {
     }).join('') + cuposHoraHtml + '</div>';
   }
   let reqTags = '';
+  const concTags = (c.concentraciones || []).map(x => '<span class="tag conc">Concentración · ' + esc(x) + '</span>').join('');
   if ((c.obligatoriaEn || []).length || (c.electivaEn || []).length) {
-    reqTags = '<div class="chiprow">' + (c.obligatoriaEn && enTodasLasLics(c.obligatoriaEn) ? ['Todas las licenciaturas', ...c.obligatoriaEn.filter(p => !LICS.includes(p))] : c.obligatoriaEn || []).map(p => '<span class="tag oblig">Obligatoria · ' + esc(p) + '</span>').join('')
+    reqTags = '<div class="chiprow">' + concTags + (c.obligatoriaEn && enTodasLasLics(c.obligatoriaEn) ? ['Todas las licenciaturas', ...c.obligatoriaEn.filter(p => !LICS.includes(p))] : c.obligatoriaEn || []).map(p => '<span class="tag oblig">Obligatoria · ' + esc(p) + '</span>').join('')
       + (c.electivaEn || []).map(p => '<span class="tag elect">Electiva · ' + esc(p) + '</span>').join('') + '</div>';
   }
+  else if (concTags) reqTags = '<div class="chiprow">' + concTags + '</div>';
   // Cada línea «Etiqueta: texto» (p. ej. «Educación General: …») se muestra en su propio renglón con la etiqueta destacada
   const lineas = (v) => String(v).split('\n').filter((x) => x.trim()).map((x) => { const m = /^([^:]{3,40}):\s*(.+)$/.exec(x); return '<div class="ln">' + (m ? '<b>' + esc(m[1]) + ':</b> ' + esc(m[2]) : esc(x)) + '</div>'; }).join('');
   const fila = (l, v) => v ? '<div><div class="l">' + l + '</div><div class="v">' + lineas(v) + '</div></div>' : '';
