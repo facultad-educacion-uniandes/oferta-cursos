@@ -3233,6 +3233,7 @@ window.OFERTA = {
     {
       "id": "pmwut82suzys",
       "nombre": "Irma Alicia Flores Hinojos",
+      "cargo": "Profesora Asociada",
       "imagen": "media/prof-irma-2.webp",
       "areas": [
         "Práctica docente",
@@ -3246,11 +3247,13 @@ window.OFERTA = {
     {
       "id": "pmwut82svp48",
       "nombre": "Alvaro Andres Pinzon Ricaurte",
+      "cargo": "Profesor Asociado",
       "bio": []
     },
     {
       "id": "pmwut82sxdtl",
       "nombre": "Luz Adriana Osorio Gomez",
+      "cargo": "Profesora",
       "linkedin": "https://co.linkedin.com/in/luz-adriana-osorio-g%C3%B3mez-18710228",
       "bio": []
     }
