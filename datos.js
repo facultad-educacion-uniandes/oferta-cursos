@@ -2976,7 +2976,7 @@ window.OFERTA = {
       "id": "p18",
       "nombre": "Isabel Tejada",
       "cargo": "Profesora Asociada",
-      "imagen": "media/prof-p18-taller.webp",
+      "imagen": "media/prof-p18-final.webp",
       "areas": [
         "Inteligencia artificial",
         "Bienestar y socioemocional",
