@@ -22,7 +22,7 @@
     ["Doctorado", ["Doctorado en Educación"]]
   ];
   const CONCENTRACIONES = ["Bienestar, Convivencia y Justicia Social", "Desarrollo y Educación Inicial", "Innovación Curricular y Pedagógica", "Liderazgo y Política Educativa"];
-  const CAMPOS_CURSO = ["id", "oculto", "titulo", "titulo2", "categoria", "tipo", "track", "codigo", "creditos", "semanas", "modalidad", "imagen", "descripcion", "prerrequisitos", "fijarPrerrequisitos", "correquisitos", "observaciones", "concentraciones", "obligatoriaEn", "electivaEn", "secciones"];
+  const CAMPOS_CURSO = ["id", "oculto", "titulo", "titulo2", "categoria", "tipo", "track", "codigo", "creditos", "semanas", "modalidad", "imagen", "descripcion", "prerrequisitos", "fijarPrerrequisitos", "correquisitos", "observaciones", "concentraciones", "temas", "obligatoriaEn", "electivaEn", "secciones"];
   const CAMPOS_PROFE = ["id", "oculto", "nombre", "cargo", "imagen", "areas", "linkedin", "perfil", "bio"];
 
   const LS = (() => { try { localStorage.setItem("__t", "1"); localStorage.removeItem("__t"); return localStorage; } catch (e) { return null; } })();
@@ -232,6 +232,28 @@
       </button></li>`).join("") || `<li class="ad-vacio">Sin resultados</li>`;
   }
 
+  /* Temas: lista común (D.temas) para cursos (c.temas) y profes (p.areas); máximo 3 por ficha. */
+  function checksTemas(obj, clave) {
+    const caja = document.createElement("div");
+    caja.className = "ad-checks";
+    const lista = [...(D.temas || []), ...(obj[clave] || []).filter((x) => !(D.temas || []).includes(x))];
+    const pintar = () => caja.querySelectorAll("input").forEach((i) => { i.disabled = !i.checked && (obj[clave] || []).length >= 3; });
+    lista.forEach((t) => {
+      const l = document.createElement("label");
+      l.innerHTML = `<input type="checkbox" ${(obj[clave] || []).includes(t) ? "checked" : ""}> ${esc(t)}`;
+      l.querySelector("input").addEventListener("change", (e) => {
+        const v = (obj[clave] || []).filter((x) => x !== t);
+        if (e.target.checked) v.push(t);
+        v.sort((a, b) => lista.indexOf(a) - lista.indexOf(b));
+        if (v.length) obj[clave] = v; else delete obj[clave];
+        pintar(); cambio(false);
+      });
+      caja.appendChild(l);
+    });
+    pintar();
+    return caja;
+  }
+
   function checksProgramas(c, clave) {
     const caja = document.createElement("div");
     const conocidos = new Set(PROGRAMAS.flatMap(([, ps]) => ps));
@@ -380,6 +402,10 @@
     g2.appendChild(campo("Observaciones / restricciones", texto(c.observaciones, (v) => { c.observaciones = v; }, { area: true, bajo: true, repintar: false }), null, true));
     f.appendChild(g2);
 
+    f.insertAdjacentHTML("beforeend", `<p class="ad-seccion">Temas (máximo 3)</p>`);
+    f.appendChild(checksTemas(c, "temas"));
+    f.insertAdjacentHTML("beforeend", `<small class="ad-nota">Conectan el curso con los profes del mismo tema: en el sitio, tocar un tema muestra todo lo relacionado.</small>`);
+
     if (c.categoria === "posgrado" || (c.concentraciones || []).length) {
       f.insertAdjacentHTML("beforeend", `<p class="ad-seccion">Concentraciones a las que aplica</p>`);
       const cc = document.createElement("div");
@@ -447,15 +473,7 @@
     g.className = "ad-rejilla";
     g.appendChild(campo("Nombre", texto(p.nombre, (v) => { p.nombre = v; $("#form-profe h2").textContent = v || "Nuevo profesor"; }), null, true));
     g.appendChild(campo("Cargo", texto(p.cargo, (v) => { p.cargo = v; }, { placeholder: "Profesora Asociada" }), null, true));
-    const areas = document.createElement("div");
-    areas.className = "ad-rejilla";
-    const leerAreas = () => {   // se leen las tres casillas juntas: borrar una no corre las demás
-      const lista = [...areas.querySelectorAll("input")].map((x) => x.value.trim()).filter(Boolean);
-      if (lista.length) p.areas = lista; else delete p.areas;
-    };
-    [0, 1, 2].forEach((i) => areas.appendChild(campo("Área " + (i + 1), texto((p.areas || [])[i], leerAreas,
-      { placeholder: ["Educación inicial", "Formación ciudadana", "Innovación educativa"][i], repintar: false }))));
-    g.appendChild(campo("Áreas en las que se especializa (máximo 3)", areas, "Se muestran como etiquetas en la tarjeta del profesor. Frases cortas, de 2 a 4 palabras.", true));
+    g.appendChild(campo("Temas en los que se especializa (máximo 3)", checksTemas(p, "areas"), "Son los mismos temas de los cursos: en el sitio, tocar uno muestra sus cursos y profes relacionados.", true));
     const url = (v) => { v = v.trim(); return v && !/^https?:\/\//i.test(v) ? "https://" + v : v; };
     g.appendChild(campo("LinkedIn (opcional)", texto(p.linkedin, (v) => { p.linkedin = url(v); }, { placeholder: "https://www.linkedin.com/in/…", repintar: false }), "Se muestra como botón en la ficha del profesor."));
     g.appendChild(campo("Perfil en la página de la Facultad (opcional)", texto(p.perfil, (v) => { p.perfil = url(v); }, { placeholder: "https://educacion.uniandes.edu.co/es/comunidad/profes/…", repintar: false })));

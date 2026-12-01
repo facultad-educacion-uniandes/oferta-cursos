@@ -96,7 +96,8 @@ html[data-look="folleto"] {
 [data-look="folleto"] .pcard .ini { color: rgba(0,0,0,.28); font-family: var(--serif); }
 [data-look="folleto"] .pcard .pn { font-family: var(--serif); font-weight: 700; font-size: 1.05rem; text-transform: none; letter-spacing: 0; }
 [data-look="folleto"] .pcard .pr { font-family: var(--sans); font-size: .82rem; color: #444; }
-[data-look="folleto"] .pareas span { background: transparent; border-color: var(--ink); color: var(--ink); }
+[data-look="folleto"] .pareas span, [data-look="folleto"] .pareas button, [data-look="folleto"] .card .head .pareas span { background: transparent; border-color: var(--ink); color: var(--ink); }
+[data-look="folleto"] .pareas button:hover, [data-look="folleto"] .pareas button:focus-visible { background: var(--ink); color: var(--paper, #fff); }
 [data-look="folleto"] .pcard .pc { font-family: var(--serif); font-style: italic; color: var(--red); font-size: .85rem; }
 
 /* ---------- Pensums ---------- */

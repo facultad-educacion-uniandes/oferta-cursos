@@ -241,12 +241,13 @@ function courseCard(c, track, i) {
   const img = c.imagen ? '<img src="' + esc(c.imagen) + '" alt="" loading="lazy">' : '';
   const conc = (c.concentraciones || []).length ? '<span class="conc">' + (c.concentraciones.length > 1 ? 'Concentraciones: ' : 'Concentración: ') + esc(c.concentraciones.join(' · ')) + '</span>' : '';
   const h3 = (t) => '<h3 class="display">' + esc(tit(t)) + (c.titulo2 ? '<br>' + esc(tit(c.titulo2)) : '') + '</h3>' + conc;
-  let head = h3(c.titulo);
+  const temasCard = temaChips((c.temas || []).slice(0, 3), false);
+  let head = h3(c.titulo) + temasCard;
   if (FOLLETO) {   // mismo orden que las tarjetas de pensum: antetítulo, nombre, datos, enlace
     const cbu = /^CBU\s*-\s*/i;
     const ante = cbu.test(c.titulo || '') ? 'CBU' : NIVELES[c.tipo];
     const datos = [c.creditos ? c.creditos + (c.creditos === 1 ? ' crédito' : ' créditos') : '', c.modalidad ? (MODLABEL[c.modalidad] || c.modalidad) : ''].filter(Boolean).join(' · ');
-    head = (ante ? '<span class="cur-ante">' + ante + '</span>' : '') + h3((c.titulo || '').replace(cbu, '')) + (datos ? '<span class="cur-datos">' + esc(datos) + '</span>' : '') + '<span class="cur-ver">Ver curso</span>';
+    head = (ante ? '<span class="cur-ante">' + ante + '</span>' : '') + h3((c.titulo || '').replace(cbu, '')) + (datos ? '<span class="cur-datos">' + esc(datos) + '</span>' : '') + temasCard + '<span class="cur-ver">Ver curso</span>';
   }
   return '<button class="card" style="--i:' + Math.min(i, 11) + '" onclick="openCourse(' + jsq(c.id) + ')">'
     + '<div class="head">' + head + '</div>'
@@ -324,7 +325,7 @@ function renderProfes() {
     const ph = p.imagen ? '<img src="' + esc(p.imagen) + '" alt="" loading="lazy">' : '<span class="ini display">' + esc(iniciales(p.nombre)) + '</span>';
     return '<button class="pcard" style="--i:' + Math.min(i, 11) + '" onclick="openProf(' + jsq(p.id) + ')"><div class="ph">' + ph + '</div>'
       + '<div><p class="pn display">' + esc(p.nombre) + '</p>' + (p.cargo ? '<p class="pr">' + esc(p.cargo) + '</p>' : '')
-      + (areas.length ? '<div class="pareas">' + areas.map(a => '<span>' + esc(a) + '</span>').join('') + '</div>' : (n ? '<p class="pc">' + n + (n === 1 ? ' curso' : ' cursos') + '</p>' : '')) + '</div></button>';
+      + (areas.length ? temaChips(areas, false) : (n ? '<p class="pc">' + n + (n === 1 ? ' curso' : ' cursos') + '</p>' : '')) + '</div></button>';
   }).join('');
   app.innerHTML = header('profes') + '<div class="wrap' + entra() + '">'
     + '<div class="sechead"><h2 class="display">' + encabezado('Profes de la Facu', 'Profes de la <em>Facu</em>') + '</h2><p>' + profes.length + ' profesores</p></div>'
@@ -360,6 +361,21 @@ function closeDrawer(instantaneo) {
   if (rapido) { b.remove(); return; }
   b.classList.add('saliendo');
   setTimeout(() => b.remove(), 260);
+}
+// Temas: la misma lista (O.temas) etiqueta a profes (p.areas) y cursos (c.temas); tocar uno muestra todo lo relacionado
+const temasDe = (x) => (x.areas || x.temas || []).slice(0, 3);
+const temaChips = (lista, tocar) => lista.length ? '<div class="pareas' + (tocar ? ' tocar' : '') + '">' + lista.map(t => tocar ? '<button onclick="openTema(' + esc(jsq(t)) + ')">' + esc(t) + '</button>' : '<span>' + esc(t) + '</span>').join('') + '</div>' : '';
+function openTema(t) {
+  const cursos = CURSOS.filter(c => (c.temas || []).includes(t));
+  const profes = PROFS.filter(p => (p.areas || []).includes(t) && cursosDe(p.id).length);
+  const item = (c) => '<button class="courselink" onclick="openCourse(' + jsq(c.id) + ')"><span class="pt ' + (c.categoria === 'pregrado' ? 'g' : 'k') + '">' + esc(c.tipo) + '</span><span class="ct display">' + esc(tit(c.titulo)) + '</span>' + (c.codigo ? '<span class="cc">' + esc(c.codigo) + '</span>' : '') + '</button>';
+  const prof = (p) => '<button class="courselink" onclick="openProf(' + jsq(p.id) + ')"><span class="ct display">' + esc(p.nombre) + '</span>' + (p.cargo ? '<span class="cc">' + esc(p.cargo) + '</span>' : '') + '</button>';
+  const lista = (titulo, xs, f) => xs.length ? '<div style="margin-top:28px"><p class="grouplabel">' + titulo + '</p><div style="display:flex;flex-direction:column;gap:8px">' + xs.map(f).join('') + '</div></div>' : '';
+  mountDrawer('<div class="top"><button class="closeb g" onclick="closeDrawer()">←</button><span class="rankpill">Tema</span></div>'
+    + '<div class="dpad"><h2 class="dtitle display">' + esc(t) + '</h2>'
+    + '<p class="tema-sub">' + cursos.length + (cursos.length === 1 ? ' curso' : ' cursos') + ' · ' + profes.length + (profes.length === 1 ? ' profe' : ' profes') + '</p>'
+    + lista('Cursos relacionados', cursos, item) + lista('Profes que trabajan este tema', profes, prof)
+    + (cursos.length || profes.length ? '' : '<p class="tema-sub">Todavía no hay cursos ni profes con este tema en el periodo.</p>') + '</div>');
 }
 function mountDrawer(html) {
   closeDrawer(true);
@@ -407,6 +423,7 @@ function openCourse(id) {
     + (c.imagen ? '<div class="pdphoto"><img src="' + esc(c.imagen) + '" alt=""></div>' : '')
     + '<div class="dpad"><h2 class="dtitle display">' + esc(tit(c.titulo)) + (c.titulo2 ? '<br>' + esc(tit(c.titulo2)) : '') + '</h2>'
     + ((metaPrim.length || metaSec.length) ? '<div class="dmeta">' + (metaPrim.length ? '<div>' + metaPrim.map(esc).join('  |  ') + '</div>' : '') + (metaSec.length ? '<div>' + metaSec.map(esc).join('  |  ') + '</div>' : '') + '</div>' : '')
+    + temaChips((c.temas || []).slice(0, 3), true)
     + secHtml + (c.descripcion && c.descripcion.length ? '<div style="margin-top:24px">' + parrafos(c.descripcion) + '</div>' : '') + reqTags + info + '</div>');
 }
 function openProf(id) {
@@ -420,7 +437,7 @@ function openProf(id) {
   mountDrawer('<div class="top"><button class="closeb g" onclick="closeDrawer()">←</button>' + (p.cargo ? '<span class="rankpill">' + esc(p.cargo) + '</span>' : '') + '</div>'
     + (p.imagen ? '<div class="pdphoto"><img src="' + esc(p.imagen) + '" alt=""></div>' : '<div class="pdphoto"><div class="fallback"><span>' + esc(iniciales(p.nombre)) + '</span></div></div>')
     + '<div class="dpad"><h2 class="dtitle display">' + esc(p.nombre) + '</h2>'
-    + ((p.areas || []).length ? '<div class="pareas" style="margin-top:12px">' + p.areas.slice(0, 3).map(a => '<span>' + esc(a) + '</span>').join('') + '</div>' : '')
+    + temaChips(temasDe(p), true)
     + (p.linkedin || p.perfil ? '<div class="plinks">' + (p.linkedin ? '<a href="' + esc(p.linkedin) + '" target="_blank" rel="noopener">LinkedIn ↗</a>' : '') + (p.perfil ? '<a href="' + esc(p.perfil) + '" target="_blank" rel="noopener">Perfil en la Facultad ↗</a>' : '') + '</div>' : '')
     + (p.bio && p.bio.length ? '<div style="margin-top:20px;border-top:1px solid #f0f0f0;padding-top:20px">' + parrafos(p.bio) + '</div>' : '')
     + cursosHtml + '</div>');

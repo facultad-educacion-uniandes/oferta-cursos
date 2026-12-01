@@ -6,6 +6,21 @@
    secciones[].profesores = ids de profesores. */
 
 window.OFERTA = {
+  "temas": [
+    "Inteligencia artificial",
+    "Educación inicial",
+    "Aprendizaje y desarrollo",
+    "Bienestar y socioemocional",
+    "Ciudadanía y democracia",
+    "Currículo y pedagogía",
+    "Innovación educativa",
+    "Investigación educativa",
+    "Evaluación educativa",
+    "Política y liderazgo",
+    "Matemáticas y STEM",
+    "Práctica docente",
+    "Diversidad e interculturalidad"
+  ],
   "cursos": [
     {
       "id": "c90",
@@ -20,6 +35,11 @@ window.OFERTA = {
       "descripcion": [
         "Ser un espacio de pensamiento crítico y acción transformadora frente a la integración de la inteligencia artificial generativa (IAGen) en la educación. Este semillero busca formar educadorxs que usan la IA como interlocutora pedagógica, comprendiendo la importancia de fomentar, ejercer y cultivar la agencia humana en el centro de las decisiones educativas.",
         "Promovemos la co-inteligencia, la alfabetización digital crítica y situada, y el diseño de futuros educativos deseables centrados en el ser humano."
+      ],
+      "temas": [
+        "Inteligencia artificial",
+        "Investigación educativa",
+        "Innovación educativa"
       ],
       "obligatoriaEn": [],
       "electivaEn": [],
@@ -79,6 +99,9 @@ window.OFERTA = {
       "descripcion": [
         "El curso aborda varias maneras de concebir la democracia y por diferentes relaciones que aparecen entre ella y la educación. Pero el interés principal aparece en el uso de estos elementos teóricos para la propia formación ética y ciudadana, para preguntarnos por las implicaciones que tienen para la propia vida. Así, en cada tema que trabajamos, abordamos alguna idea o principio central, o algún debate o preocupación propia de él, y nos preguntamos cómo nos toca, cómo somos a veces parte de los problemas, o qué nos demanda. La idea es examinar críticamente nuestras actitudes y emociones, entendiéndolas como claves en nuestro carácter y por lo tanto también para definir en últimas nuestras acciones en nuestra condición de ciudadanes y de miembros de una comunidad educativa. Este examen reconoce que hemos desarrollado —o dejado de desarrollar— dichas emociones y actitudes en contexto sociales y culturales particulares que también es necesario examinar. Así, este curso se alinea con la filosofía general que guía el CBU y en general a la educación integral uniandina al ayudarnos a desarrollar tanto unas comprensiones críticas particulares de 1) temas sustantivos de educación y democracia, y de 2) nuestra propia manera de ser en esos dos ámbitos de la educación y la ciudadanía; como a desarrollar competencias para continuar enriqueciendo esas comprensiones en el futuro. A les estudiantes este curso les servirá para reconocer y asumir más plenamente su vida en sus diferentes ámbitos, incluido el laboral, desde una comprensión más profunda de sus posibilidades y responsabilidades en la construcción colectiva de dichos ámbitos."
       ],
+      "temas": [
+        "Ciudadanía y democracia"
+      ],
       "obligatoriaEn": [],
       "electivaEn": [],
       "secciones": [
@@ -115,6 +138,10 @@ window.OFERTA = {
       "descripcion": [
         "Una de las preguntas más importantes a las que nos enfrentamos con la crisis de la sostenibilidad es ¿Qué podemos hacer al respecto? La mayoría de nosotros reconocemos que tenemos que cambiar nuestros comportamientos cotidianos y que, dada la profundidad y la escala de las crisis, necesitamos un cambio rápido y sustantivo.",
         "En este curso veremos cómo podemos generar cambios y transformaciones (a nivel individual, organizacional y social) para la sostenibilidad desde la educación formal y no-formal. El curso está diseñado para personas en diferentes carreras (artes, humanidades, ciencias, ciencias sociales, derecho, ciencia política, educación, etc.) interesados en promover sostenibilidad desde sus propias disciplinas y en diversos espacios institucionales."
+      ],
+      "temas": [
+        "Ciudadanía y democracia",
+        "Política y liderazgo"
       ],
       "obligatoriaEn": [],
       "electivaEn": [],
@@ -223,6 +250,9 @@ window.OFERTA = {
       "descripcion": [
         "El aprendizaje es uno de los procesos psicológicos más intrigantes. Por una parte, es central a la adaptación de los organismos al ambiente y por esta razón pasa desapercibido. Por otro lado, requiere condiciones muy precisas para su ocurrencia y es relativamente raro en ciertas ocasiones. Además, es el producto de complejos procesos biológicos, cognitivos y socioculturales. Pero, sobre todo, el aprendizaje es, en últimas, una condición necesaria para el logro de los objetivos educativos y para la recreación permanente de la cultura. Dicho de manera simple, sin aprendizaje no hay educación.",
         "¿Qué es el aprendizaje? ¿Cómo ocurre? ¿Cómo podemos promover el aprendizaje y saber que alguien ha aprendido? En este curso estudiaremos las principales teorías que han intentado responder estas preguntas: las teorías conductistas, las teorías cognitivas y la teoría sociocultural. Este recorrido nos llevará a comprender que no hay una única respuesta para esas preguntas y que, por el contrario, el aprendizaje ha sido definido y explicado de diferentes maneras. Este curso parte de la idea de que todas esas teorías tienen fortalezas que deben ser valoradas cuando se trata de entender los problemas que supone la educación. Adicionalmente, al estudiar esas teorías veremos que, aunque solo algunas de ellas hicieron planteamientos explícitos para la educación, todas tienen implicaciones importantes para la práctica pedagógica. A lo largo del curso prestaremos especial atención a esas implicaciones para que, al final del semestre, comprendan el lugar que esas teorías pueden tener en su práctica futura como educadores."
+      ],
+      "temas": [
+        "Aprendizaje y desarrollo"
       ],
       "obligatoriaEn": [
         "Licenciatura en Artes",
@@ -336,6 +366,11 @@ window.OFERTA = {
       "descripcion": [
         "Si desea inscribir el curso debe conversarlo con la profesora Paula García (pb.garcia@uniandes.edu.co)"
       ],
+      "temas": [
+        "Bienestar y socioemocional",
+        "Aprendizaje y desarrollo",
+        "Investigación educativa"
+      ],
       "obligatoriaEn": [],
       "electivaEn": [],
       "secciones": [
@@ -360,6 +395,9 @@ window.OFERTA = {
       "imagen": "media/course-80.webp",
       "descripcion": [
         "Este curso busca brindar a los/as estudiantes la oportunidad de participar de primera mano en actividades investigativas del grupo de investigación en educación para la primera infancia. Esto implica aproximarse de manera crítica a diferentes herramientas, metodologías y temáticas, así como hacer parte activa de distintas fases del proceso investigativo."
+      ],
+      "temas": [
+        "Investigación educativa"
       ],
       "obligatoriaEn": [],
       "electivaEn": [],
@@ -593,6 +631,10 @@ window.OFERTA = {
       "prerrequisitos": "Educación: Teorías y retos del aprendizaje",
       "fijarPrerrequisitos": true,
       "observaciones": "Solo para estudiantes que cursan cuarto semestre en adelante.",
+      "temas": [
+        "Práctica docente",
+        "Evaluación educativa"
+      ],
       "obligatoriaEn": [
         "Licenciatura en Artes",
         "Licenciatura en Biología",
@@ -648,6 +690,9 @@ window.OFERTA = {
       ],
       "prerrequisitos": "Educación: Práctica formativa 1",
       "observaciones": "Solo para estudiantes que cursan cuarto semestre en adelante.\nEs necesario haber cursado el 50% de los cursos disciplinares.",
+      "temas": [
+        "Práctica docente"
+      ],
       "obligatoriaEn": [
         "Licenciatura en Artes",
         "Licenciatura en Biología",
@@ -702,6 +747,9 @@ window.OFERTA = {
       ],
       "prerrequisitos": "Educación: Práctica formativa 2",
       "observaciones": "Solo para estudiantes que cursan cuarto semestre en adelante.",
+      "temas": [
+        "Práctica docente"
+      ],
       "obligatoriaEn": [
         "Licenciatura en Artes",
         "Licenciatura en Biología",
@@ -763,6 +811,10 @@ window.OFERTA = {
       "prerrequisitos": "Educación General: English 06\nEducación: Evaluación del aprendizaje · Clima de aula y competencias socioemocionales · Diseño curricular",
       "fijarPrerrequisitos": true,
       "correquisitos": "Práctica Profesional 1",
+      "temas": [
+        "Currículo y pedagogía",
+        "Evaluación educativa"
+      ],
       "obligatoriaEn": [
         "Licenciatura en Artes",
         "Licenciatura en Biología",
@@ -821,6 +873,11 @@ window.OFERTA = {
       "prerrequisitos": "Educación General: English 06\nEducación: Retos pedagógicos de la disciplina 1",
       "fijarPrerrequisitos": true,
       "correquisitos": "Práctica Profesional 2",
+      "temas": [
+        "Currículo y pedagogía",
+        "Aprendizaje y desarrollo",
+        "Evaluación educativa"
+      ],
       "obligatoriaEn": [
         "Licenciatura en Artes",
         "Licenciatura en Biología",
@@ -866,6 +923,9 @@ window.OFERTA = {
       "prerrequisitos": "Educación General: English 06\nEducación: Lab. la educación en Colombia · Lab el sentido de la educación · Práctica formativa 3 · El sentido de la educación · La educación en Colombia",
       "correquisitos": "Retos pedagógicos de la disciplina 1",
       "observaciones": "Es necesario haber cursado el 80% de los cursos disciplinares.",
+      "temas": [
+        "Práctica docente"
+      ],
       "obligatoriaEn": [
         "Licenciatura en Artes",
         "Licenciatura en Biología",
@@ -925,6 +985,9 @@ window.OFERTA = {
       "fijarPrerrequisitos": true,
       "correquisitos": "Retos pedagógicos de la disciplina 2",
       "observaciones": "Es necesario haber cursado el 100% de los cursos disciplinares.",
+      "temas": [
+        "Práctica docente"
+      ],
       "obligatoriaEn": [
         "Licenciatura en Artes",
         "Licenciatura en Biología",
@@ -1049,6 +1112,9 @@ window.OFERTA = {
       "imagen": "media/course-64.webp",
       "descripcion": [
         "El propósito de este curso es introducir a las y los estudiantes en conceptos, debates y prácticas clave del campo de la educación. El curso se teje alrededor de dos preguntas centrales: ¿para qué educamos? y, ¿cómo educamos? Para responder a estas preguntas, se analizan diversos aportes del pensamiento curricular y pedagógico. En ocasiones se ha entendido el concepto de currículo únicamente como planes de estudio, muchas veces impuestos de forma externa; esta comprensión ha limitado la atención que se presta a las otras dimensiones de lo curricular y ha distanciado a los actores educativos de su papel fundamental como agentes constructores del currículo. En este curso se analizan de manera crítica y propositiva diferentes perspectivas curriculares y la manera como éstas permiten redefinir el concepto de currículo. Se entretejen aportes desde el pensamiento pedagógico para reflexionar sobre la relación entre lo curricular y lo pedagógico, y expandir la aproximación al análisis de la práctica educativa. A partir de esto, el curso busca que los participantes: reflexionen acerca de y reconstruyan sus propios conceptos y perspectivas sobre el currículo y la pedagogía; generen un compromiso con su rol personal como pedagogos y agentes constructores de currículo; evalúen currículos y prácticas pedagógicas de manera crítica y sustentada; y propongan acciones de transformación de sus propios contextos educativos."
+      ],
+      "temas": [
+        "Currículo y pedagogía"
       ],
       "obligatoriaEn": [
         "Todos los posgrados"
@@ -1344,6 +1410,9 @@ window.OFERTA = {
       "imagen": "media/course-57.webp",
       "descripcion": [],
       "prerrequisitos": "Educación: Tesis 1",
+      "temas": [
+        "Investigación educativa"
+      ],
       "obligatoriaEn": [],
       "electivaEn": [],
       "secciones": [
@@ -1369,6 +1438,9 @@ window.OFERTA = {
       "imagen": "media/course-56.webp",
       "descripcion": [],
       "prerrequisitos": "Educación: Investigación en educación posgrados",
+      "temas": [
+        "Investigación educativa"
+      ],
       "obligatoriaEn": [
         "Maestría en Educación – Investigación (semipresencial)"
       ],
@@ -1418,6 +1490,9 @@ window.OFERTA = {
       "imagen": "media/course-55.webp",
       "descripcion": [],
       "prerrequisitos": "Educación: Trabajo de grado I",
+      "temas": [
+        "Investigación educativa"
+      ],
       "obligatoriaEn": [
         "Maestría en Educación – Investigación (semipresencial)"
       ],
@@ -1485,6 +1560,9 @@ window.OFERTA = {
         "Este curso tiene como propósito enfrentar a las y los estudiantes a una experiencia de diseño de una innovación educativa orientada al mejoramiento de su propia práctica, de la práctica de otros educadores o de prácticas institucionales. Para lograrlo, se apropian de un marco de innovación educativa que les permite intervenir críticamente en contextos de educación formal, no formal o informal, promoviendo ambientes de aprendizaje efectivos, participativos, reflexivos y críticos. Este propósito se sustenta en la comprensión de la innovación educativa como un proceso deliberado y planificado de solución de problemas, que busca mejorar la calidad del aprendizaje mediante la superación de enfoques tradicionales de enseñanza (UNESCO, 2016). Como eje metodológico se incorpora el Pensamiento de Diseño (Design Thinking), una estrategia centrada en las personas, que promueve la creatividad, la empatía y la colaboración como vías para resolver problemas complejos (Peralta, 2020; Videla et al., 2024). Esta metodología permite a los futuros innovadores/as educativos/as comprender profundamente las necesidades reales de quienes participan en los procesos de enseñanza-aprendizaje —estudiantes, docentes o equipos de apoyo— y diseñar soluciones pertinentes a partir de un enfoque humanizado e inclusivo."
       ],
       "prerrequisitos": "Educación: Currículo y pedagogía",
+      "temas": [
+        "Innovación educativa"
+      ],
       "obligatoriaEn": [
         "Maestría en Educación – Profundización (semipresencial)",
         "Maestría en Educación – Profundización (virtual)"
@@ -1558,6 +1636,9 @@ window.OFERTA = {
         "Este curso tiene como propósito enfrentar a las y los estudiantes a una experiencia de diseño de una innovación educativa orientada al mejoramiento de su propia práctica, de la práctica de otros educadores o de prácticas institucionales. Para lograrlo, se apropian de un marco de innovación educativa que les permite intervenir críticamente en contextos de educación formal, no formal o informal, promoviendo ambientes de aprendizaje efectivos, participativos, reflexivos y críticos. Este propósito se sustenta en la comprensión de la innovación educativa como un proceso deliberado y planificado de solución de problemas, que busca mejorar la calidad del aprendizaje mediante la superación de enfoques tradicionales de enseñanza (UNESCO, 2016). Como eje metodológico se incorpora el Pensamiento de Diseño (Design Thinking), una estrategia centrada en las personas, que promueve la creatividad, la empatía y la colaboración como vías para resolver problemas complejos (Peralta, 2020; Videla et al., 2024). Esta metodología permite a los futuros innovadores/as educativos/as comprender profundamente las necesidades reales de quienes participan en los procesos de enseñanza-aprendizaje —estudiantes, docentes o equipos de apoyo— y diseñar soluciones pertinentes a partir de un enfoque humanizado e inclusivo."
       ],
       "prerrequisitos": "Educación: Proyecto innovación educativa I",
+      "temas": [
+        "Innovación educativa"
+      ],
       "obligatoriaEn": [
         "Maestría en Educación – Profundización (semipresencial)",
         "Maestría en Educación – Profundización (virtual)"
@@ -1626,6 +1707,9 @@ window.OFERTA = {
       "modalidad": "PRESENCIAL",
       "imagen": "media/course-33.webp",
       "descripcion": [],
+      "temas": [
+        "Investigación educativa"
+      ],
       "obligatoriaEn": [
         "Doctorado en Educación"
       ],
@@ -1651,6 +1735,9 @@ window.OFERTA = {
       "modalidad": "PRESENCIAL",
       "imagen": "media/course-32.webp",
       "descripcion": [],
+      "temas": [
+        "Investigación educativa"
+      ],
       "obligatoriaEn": [
         "Doctorado en Educación"
       ],
@@ -1692,6 +1779,9 @@ window.OFERTA = {
       "descripcion": [],
       "prerrequisitos": "Educación General: Inglés doctorados 2\nEducación: Elaboración de propuesta I",
       "observaciones": "2",
+      "temas": [
+        "Investigación educativa"
+      ],
       "obligatoriaEn": [
         "Doctorado en Educación"
       ],
@@ -1771,6 +1861,9 @@ window.OFERTA = {
         "Dada la naturaleza diversa de los temas y de los participantes, este programa sirve de orientación general y es co-construido de manera participativa con el grupo de estudiantes doctorales. De esta manera, el cronograma y los énfasis temáticos se adaptan cada semestre para responder de forma directa a las necesidades específicas de aprendizaje, avances y hitos académicos de los doctorandos matriculados."
       ],
       "observaciones": "5",
+      "temas": [
+        "Investigación educativa"
+      ],
       "obligatoriaEn": [
         "Doctorado en Educación"
       ],
@@ -1804,6 +1897,9 @@ window.OFERTA = {
       "descripcion": [],
       "prerrequisitos": "Educación: Coloquio de investigación I",
       "observaciones": "3",
+      "temas": [
+        "Investigación educativa"
+      ],
       "obligatoriaEn": [
         "Doctorado en Educación"
       ],
@@ -1837,6 +1933,9 @@ window.OFERTA = {
       "descripcion": [],
       "prerrequisitos": "Educación: Coloquio de investigación II",
       "observaciones": "5",
+      "temas": [
+        "Investigación educativa"
+      ],
       "obligatoriaEn": [
         "Doctorado en Educación"
       ],
@@ -1870,6 +1969,9 @@ window.OFERTA = {
       "descripcion": [],
       "prerrequisitos": "Educación: Coloquio de investigación III",
       "observaciones": "3",
+      "temas": [
+        "Investigación educativa"
+      ],
       "obligatoriaEn": [
         "Doctorado en Educación"
       ],
@@ -1903,6 +2005,9 @@ window.OFERTA = {
       "descripcion": [],
       "prerrequisitos": "Educación: Coloquio de investigación IV",
       "observaciones": "3",
+      "temas": [
+        "Investigación educativa"
+      ],
       "obligatoriaEn": [
         "Doctorado en Educación"
       ],
@@ -1936,6 +2041,9 @@ window.OFERTA = {
       "descripcion": [],
       "prerrequisitos": "Educación: Coloquio de investigación V",
       "observaciones": "5",
+      "temas": [
+        "Investigación educativa"
+      ],
       "obligatoriaEn": [
         "Doctorado en Educación"
       ],
@@ -1969,6 +2077,9 @@ window.OFERTA = {
       "descripcion": [],
       "prerrequisitos": "Todos estos: Inglés doctorados 2 · Elaboración de propuesta II · Examen comprensivo · Prueba capacidad investigativa · Avanzado investigación cualitativa · Avanzado investigación cuantitativa",
       "fijarPrerrequisitos": true,
+      "temas": [
+        "Investigación educativa"
+      ],
       "obligatoriaEn": [
         "Doctorado en Educación"
       ],
@@ -2013,6 +2124,9 @@ window.OFERTA = {
       "descripcion": [],
       "prerrequisitos": "Educación: Investigación doctoral I · Prueba capacidad investigativa",
       "observaciones": "2",
+      "temas": [
+        "Investigación educativa"
+      ],
       "obligatoriaEn": [
         "Doctorado en Educación"
       ],
@@ -2079,6 +2193,9 @@ window.OFERTA = {
       "descripcion": [],
       "prerrequisitos": "Educación: Preparación examen comprensivo",
       "observaciones": "5",
+      "temas": [
+        "Investigación educativa"
+      ],
       "obligatoriaEn": [
         "Doctorado en Educación"
       ],
@@ -2106,6 +2223,9 @@ window.OFERTA = {
       "prerrequisitos": "Educación: Curso avan. invest. doctoral · Elaboración de propuesta II · Examen comprensivo · EDUC 6992",
       "correquisitos": "Elaboración de Propuesta 2 o Inscribir Por A Parte",
       "observaciones": "6",
+      "temas": [
+        "Investigación educativa"
+      ],
       "obligatoriaEn": [
         "Doctorado en Educación"
       ],
@@ -2133,6 +2253,9 @@ window.OFERTA = {
       "descripcion": [],
       "prerrequisitos": "Educación General: Inglés doctorados 1",
       "observaciones": "15",
+      "temas": [
+        "Investigación educativa"
+      ],
       "obligatoriaEn": [
         "Doctorado en Educación"
       ],
@@ -2160,6 +2283,9 @@ window.OFERTA = {
       "prerrequisitos": "Educación General: Inglés doctorados 3\nEducación: Pasantía doctoral · Investigación doctoral II",
       "correquisitos": "Inglés para Doctorado 3",
       "observaciones": "2",
+      "temas": [
+        "Investigación educativa"
+      ],
       "obligatoriaEn": [],
       "electivaEn": [],
       "secciones": [
@@ -2203,6 +2329,9 @@ window.OFERTA = {
         "Recoger y analizar datos cuantitativos en estudios educativos.",
         "Reportar estudios cuantitativos de alcance pequeño en educación"
       ],
+      "temas": [
+        "Investigación educativa"
+      ],
       "obligatoriaEn": [
         "Licenciatura en Artes",
         "Licenciatura en Biología",
@@ -2243,6 +2372,10 @@ window.OFERTA = {
       "imagen": "media/curso-educ-2012.webp",
       "descripcion": [
         "Las últimas dos décadas de investigación en varias disciplinas han cambiado nuestra comprensión del desarrollo humano. Hoy las evidencias indican que los diferentes dominios del desarrollo (social, emocional, cognitivo) están entrelazados: la expresión de nuestra estructura genética y una parte significativa del desarrollo de nuestro cerebro dependen de nuestras experiencias en el mundo y de las relaciones que establecemos a lo largo de la vida. También sabemos que el aprendizaje puede promoverse efectivamente en ambientes enriquecidos y estimulantes en los que priman las relaciones de cuidado con apoyo emocional y social. Uno de los retos que hoy tenemos es incorporar ese conocimiento a las prácticas, programas y políticas educativas para asegurar que todos los niños y jóvenes puedan desarrollar plenamente su potencial. Tanto los psicólogos como los profesores son fundamentales en la creación de ambientes educativos en los que se use e incorpore lo que indica la evidencia para asegurar el desarrollo de todos los niños y jóvenes. Por esta razón, en este curso los estudiantes de educación conocerán y comprenderán los principales resultados de la investigación en desarrollo humano para que puedan incorporarlos a su práctica docente y construir ambientes de aprendizaje efectivos. De la misma manera, los estudiantes de otras disciplinas podrán aproximarse a los retos pedagógicos que les plantea el desarrollo y aportar a la calidad de los procesos de enseñanza y aprendizaje. Antes que aprender una secuencia de logros en el desarrollo, el curso está diseñado para pensar el desarrollo y su relación con el aprendizaje y la práctica docente. Este es un curso interdisciplinario, en el que la convergencia de dos de las disciplinas centrales a las ciencias del desarrollo humano aporta a la formación de los estudiantes"
+      ],
+      "temas": [
+        "Aprendizaje y desarrollo",
+        "Educación inicial"
       ],
       "obligatoriaEn": [
         "Licenciatura en Artes",
@@ -2286,6 +2419,10 @@ window.OFERTA = {
       "descripcion": [
         "El curso Razonamiento lógico matemático en educación infantil busca contribuir al conocimiento matemático y didáctico de los profesores a cargo del aprendizaje de las matemáticas en ese nivel educativo."
       ],
+      "temas": [
+        "Matemáticas y STEM",
+        "Educación inicial"
+      ],
       "obligatoriaEn": [
         "Licenciatura en Educación Infantil"
       ],
@@ -2321,6 +2458,9 @@ window.OFERTA = {
         "En consecuencia, el curso se configura como un espacio en el cual los estudiantes adelantan un ejercicio de diseño curricular con el que materializan herramientas conceptuales y metodológicas que han apropiado, conscientes de que parte del reto de transformar las prácticas pedagógicas está en la planeación e implementación de currículos retadores, pertinentes y articulados con las metas institucionales y las necesidades de los estudiantes."
       ],
       "prerrequisitos": "Educación: Teorías y retos del aprendizaje",
+      "temas": [
+        "Currículo y pedagogía"
+      ],
       "obligatoriaEn": [
         "Licenciatura en Artes",
         "Licenciatura en Biología",
@@ -2364,6 +2504,9 @@ window.OFERTA = {
       ],
       "prerrequisitos": "Educación General: Precálculo",
       "fijarPrerrequisitos": true,
+      "temas": [
+        "Matemáticas y STEM"
+      ],
       "obligatoriaEn": [
         "Licenciatura en Matemáticas"
       ],
@@ -2394,6 +2537,9 @@ window.OFERTA = {
       "imagen": "media/curso-educ-2205.webp",
       "descripcion": [],
       "prerrequisitos": "Educación General: Precálculo",
+      "temas": [
+        "Matemáticas y STEM"
+      ],
       "obligatoriaEn": [
         "Licenciatura en Matemáticas"
       ],
@@ -2427,6 +2573,10 @@ window.OFERTA = {
       "imagen": "media/curso-educ-3109.webp",
       "descripcion": [],
       "prerrequisitos": "Educación General: Inglés 3 o English 06",
+      "temas": [
+        "Currículo y pedagogía",
+        "Evaluación educativa"
+      ],
       "obligatoriaEn": [],
       "electivaEn": [],
       "secciones": [
@@ -2457,6 +2607,11 @@ window.OFERTA = {
       "imagen": "media/curso-educ-3110.webp",
       "descripcion": [],
       "prerrequisitos": "Educación: Retos pedagógicos de las disciplinas 1 - doble programa",
+      "temas": [
+        "Currículo y pedagogía",
+        "Aprendizaje y desarrollo",
+        "Evaluación educativa"
+      ],
       "obligatoriaEn": [],
       "electivaEn": [],
       "secciones": [
@@ -2487,6 +2642,9 @@ window.OFERTA = {
       "imagen": "media/curso-educ-3113.webp",
       "descripcion": [],
       "prerrequisitos": "Educación General: English 06\nEducación: Lab. la educación en Colombia · Lab el sentido de la educación · Práctica formativa 3 · El sentido de la educación · La educación en Colombia",
+      "temas": [
+        "Práctica docente"
+      ],
       "obligatoriaEn": [],
       "electivaEn": [],
       "secciones": [
@@ -2530,6 +2688,9 @@ window.OFERTA = {
       "imagen": "media/curso-educ-3114.webp",
       "descripcion": [],
       "prerrequisitos": "Educación: Práctica profesional 1 - doble programa",
+      "temas": [
+        "Práctica docente"
+      ],
       "obligatoriaEn": [],
       "electivaEn": [],
       "secciones": [
@@ -2576,6 +2737,9 @@ window.OFERTA = {
         "Asimismo, enfatiza que la atribución de causalidad no se deriva automáticamente de los modelos estadísticos, sino que exige diseños de investigación sólidos, supuestos explícitos y una reflexión metodológica cuidadosa.",
         "Como promesa de valor, el curso no profundiza en las bases matemáticas formales que sustentan las técnicas estadísticas. En cambio, prioriza una comprensión conceptual y aplicada de los principales métodos cuantitativos y su pertinencia para responder distintas preguntas de investigación. Se busca que los estudiantes desarrollen las competencias necesarias para interpretar literatura académica basada en evidencia cuantitativa, analizar críticamente sus resultados y discutir sus alcances y limitaciones. Asimismo, el curso promueve la aplicación de estas herramientas mediante el trabajo con datos reales, fomentando una interpretación rigurosa y una comunicación clara de los hallazgos."
       ],
+      "temas": [
+        "Investigación educativa"
+      ],
       "obligatoriaEn": [],
       "electivaEn": [],
       "secciones": [
@@ -2610,6 +2774,10 @@ window.OFERTA = {
       "concentraciones": [
         "Desarrollo y Educación Inicial",
         "Innovación Curricular y Pedagógica"
+      ],
+      "temas": [
+        "Aprendizaje y desarrollo",
+        "Educación inicial"
       ],
       "obligatoriaEn": [],
       "electivaEn": [],
@@ -2685,6 +2853,9 @@ window.OFERTA = {
       "concentraciones": [
         "Bienestar, Convivencia y Justicia Social"
       ],
+      "temas": [
+        "Bienestar y socioemocional"
+      ],
       "obligatoriaEn": [],
       "electivaEn": [],
       "secciones": [
@@ -2722,6 +2893,10 @@ window.OFERTA = {
         "Innovación Curricular y Pedagógica",
         "Liderazgo y Política Educativa"
       ],
+      "temas": [
+        "Política y liderazgo",
+        "Ciudadanía y democracia"
+      ],
       "obligatoriaEn": [],
       "electivaEn": [],
       "secciones": [
@@ -2756,6 +2931,10 @@ window.OFERTA = {
       "concentraciones": [
         "Bienestar, Convivencia y Justicia Social",
         "Liderazgo y Política Educativa"
+      ],
+      "temas": [
+        "Bienestar y socioemocional",
+        "Política y liderazgo"
       ],
       "obligatoriaEn": [],
       "electivaEn": [],
@@ -2799,9 +2978,9 @@ window.OFERTA = {
       "cargo": "Profesora Asociada",
       "imagen": "media/prof-18.webp",
       "areas": [
-        "Inteligencia artificial en educación",
-        "Mentalidad de crecimiento",
-        "Lenguas e interculturalidad"
+        "Inteligencia artificial",
+        "Bienestar y socioemocional",
+        "Diversidad e interculturalidad"
       ],
       "linkedin": "https://co.linkedin.com/in/isabeltejadasanchez",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/isabel-tejada",
@@ -2815,9 +2994,8 @@ window.OFERTA = {
       "cargo": "Profesor Asociado",
       "imagen": "media/prof-17.webp",
       "areas": [
-        "Filosofía de la educación",
-        "Formación ciudadana y ética",
-        "Pedagogías críticas"
+        "Ciudadanía y democracia",
+        "Currículo y pedagogía"
       ],
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/andres-mejia",
       "bio": [
@@ -2830,8 +3008,8 @@ window.OFERTA = {
       "cargo": "Profesor Asistente",
       "imagen": "media/prof-16.webp",
       "areas": [
-        "Pobreza, desigualdad y educación",
-        "Liderazgo y política educativa"
+        "Política y liderazgo",
+        "Investigación educativa"
       ],
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/hans-cabra",
       "bio": [
@@ -2845,9 +3023,9 @@ window.OFERTA = {
       "cargo": "Profesora Titular",
       "imagen": "media/prof-15.webp",
       "areas": [
-        "Aprendizaje socioemocional",
-        "Competencias ciudadanas",
-        "Clima de aula y bienestar docente"
+        "Bienestar y socioemocional",
+        "Ciudadanía y democracia",
+        "Práctica docente"
       ],
       "linkedin": "https://co.linkedin.com/in/ana-velasquez-phd",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/ana-maria-velasquez",
@@ -2861,9 +3039,8 @@ window.OFERTA = {
       "cargo": "Profesora Asociada",
       "imagen": "media/prof-14.webp",
       "areas": [
-        "Neurociencias y educación",
-        "Bilingüismo",
-        "Neurocognición"
+        "Aprendizaje y desarrollo",
+        "Diversidad e interculturalidad"
       ],
       "linkedin": "https://co.linkedin.com/in/paulabgarciacardona",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/paula-garcia",
@@ -2877,9 +3054,8 @@ window.OFERTA = {
       "cargo": "Profesora Asistente",
       "imagen": "media/prof-13.png",
       "areas": [
-        "Educación en la adolescencia",
-        "Desarrollo socioemocional",
-        "Movilidad social"
+        "Bienestar y socioemocional",
+        "Aprendizaje y desarrollo"
       ],
       "linkedin": "https://co.linkedin.com/in/nataly-obando-r",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/nataly-obando",
@@ -2894,9 +3070,8 @@ window.OFERTA = {
       "cargo": "Profesor Asociado",
       "imagen": "media/prof-12.webp",
       "areas": [
-        "Hermenéutica",
-        "Pedagogía",
-        "Ciencias sociales"
+        "Currículo y pedagogía",
+        "Investigación educativa"
       ],
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/jose-dario-herrera",
       "bio": [
@@ -2910,8 +3085,8 @@ window.OFERTA = {
       "imagen": "media/prof-11.webp",
       "areas": [
         "Educación inicial",
-        "Calidad de las interacciones",
-        "Desarrollo infantil"
+        "Evaluación educativa",
+        "Aprendizaje y desarrollo"
       ],
       "linkedin": "https://co.linkedin.com/in/carolina-maldonado-carre%C3%B1o-370856379",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/carolina-maldonado",
@@ -2928,8 +3103,8 @@ window.OFERTA = {
       "imagen": "media/prof-10.webp",
       "areas": [
         "Innovación educativa",
-        "Evaluación de los aprendizajes",
-        "Tecnología y política educativa"
+        "Evaluación educativa",
+        "Política y liderazgo"
       ],
       "linkedin": "https://co.linkedin.com/in/garycifuentes",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/gary-cifuentes",
@@ -2945,9 +3120,9 @@ window.OFERTA = {
       "cargo": "Profesora Asociada",
       "imagen": "media/prof-9.webp",
       "areas": [
-        "Educación STEM",
-        "Aprendizaje colaborativo",
-        "Evaluación del aprendizaje"
+        "Matemáticas y STEM",
+        "Evaluación educativa",
+        "Investigación educativa"
       ],
       "linkedin": "https://co.linkedin.com/in/mariana-tafur-824aa61a",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/mariana-tafur",
@@ -2963,8 +3138,8 @@ window.OFERTA = {
       "cargo": "Profesor Visitante",
       "imagen": "media/prof-8.webp",
       "areas": [
-        "Didáctica de la matemática",
-        "Formación de profesores de matemáticas"
+        "Matemáticas y STEM",
+        "Práctica docente"
       ],
       "linkedin": "https://co.linkedin.com/in/pedro-g%C3%B3mez-3560b9448",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/pedro-gomez",
@@ -2979,9 +3154,9 @@ window.OFERTA = {
       "cargo": "Profesora Asociada",
       "imagen": "media/prof-7.webp",
       "areas": [
-        "Enseñanza de las ciencias sociales",
-        "Prácticas pedagógicas",
-        "Formación de maestros"
+        "Currículo y pedagogía",
+        "Práctica docente",
+        "Diversidad e interculturalidad"
       ],
       "linkedin": "https://co.linkedin.com/in/nancy-palacios-mena-ph-d-a1204839a",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/nancy-palacios",
@@ -2997,7 +3172,7 @@ window.OFERTA = {
       "areas": [
         "Currículo y pedagogía",
         "Educación inicial",
-        "Educación ciudadana"
+        "Ciudadanía y democracia"
       ],
       "linkedin": "https://co.linkedin.com/in/eduardo-escall%C3%B3n-554b063aa",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/eduardo-escallon",
@@ -3013,9 +3188,8 @@ window.OFERTA = {
       "cargo": "Profesor Asociado",
       "imagen": "media/prof-5.webp",
       "areas": [
-        "Políticas públicas en educación",
-        "Educación y desarrollo",
-        "Educación y democracia"
+        "Política y liderazgo",
+        "Ciudadanía y democracia"
       ],
       "linkedin": "https://co.linkedin.com/in/jorge-baxter-65127717",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/jorge-baxter",
@@ -3048,8 +3222,8 @@ window.OFERTA = {
       "nombre": "Edwin Giovanni Ussa Valderrama",
       "cargo": "Profesor de Cátedra",
       "areas": [
-        "Análisis de datos en educación",
-        "Políticas públicas"
+        "Política y liderazgo",
+        "Investigación educativa"
       ],
       "linkedin": "https://co.linkedin.com/in/edwin-ussa-valderrama-691441252",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/equipo/edwin-giovanni-ussa-valderrama",
@@ -3060,9 +3234,9 @@ window.OFERTA = {
       "nombre": "Irma Alicia Flores Hinojos",
       "imagen": "media/prof-irma.webp",
       "areas": [
-        "Formación de maestros",
-        "Investigación-acción",
-        "Educación comunitaria"
+        "Práctica docente",
+        "Investigación educativa",
+        "Diversidad e interculturalidad"
       ],
       "linkedin": "https://co.linkedin.com/in/irma-alicia-flores-hinojos-25a9a348",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/irma-flores",
