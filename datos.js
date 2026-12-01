@@ -3254,6 +3254,7 @@ window.OFERTA = {
       "id": "pmwut82sxdtl",
       "nombre": "Luz Adriana Osorio Gomez",
       "cargo": "Profesora",
+      "imagen": "media/prof-osorio.webp",
       "linkedin": "https://co.linkedin.com/in/luz-adriana-osorio-g%C3%B3mez-18710228",
       "bio": []
     }
