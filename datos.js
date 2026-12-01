@@ -2798,6 +2798,12 @@ window.OFERTA = {
       "nombre": "Isabel Tejada",
       "cargo": "Profesora Asociada",
       "imagen": "media/prof-18.webp",
+      "areas": [
+        "Inteligencia artificial en educación",
+        "Mentalidad de crecimiento",
+        "Lenguas e interculturalidad"
+      ],
+      "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/isabel-tejada",
       "bio": [
         "Áreas de interés investigativo: Adquisición de lenguas (segundas, adicionales) en contextos educativos. Interculturalidad y educación. Mentalidad de crecimiento (Growth Mindset). Currículo bilingüe y multilingüe. Pedagogía y didáctica de las lenguas. Análisis del discurso. Investigación acción y formación docente. Política Lingüística."
       ]
@@ -2807,6 +2813,12 @@ window.OFERTA = {
       "nombre": "Jorge Andres Mejia Delgadillo",
       "cargo": "Profesor Asociado",
       "imagen": "media/prof-17.webp",
+      "areas": [
+        "Filosofía de la educación",
+        "Formación ciudadana y ética",
+        "Pedagogías críticas"
+      ],
+      "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/andres-mejia",
       "bio": [
         "Líneas de investigación: Filosofía de la educación, ciudadanía, pedagogías críticas, formación ciudadana y ética, pensamiento crítico en educación."
       ]
@@ -2816,6 +2828,11 @@ window.OFERTA = {
       "nombre": "Hans Walter Cabra Hernandez",
       "cargo": "Profesor Asistente",
       "imagen": "media/prof-16.webp",
+      "areas": [
+        "Pobreza, desigualdad y educación",
+        "Liderazgo y política educativa"
+      ],
+      "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/hans-cabra",
       "bio": []
     },
     {
@@ -2823,6 +2840,12 @@ window.OFERTA = {
       "nombre": "Ana Maria Velasquez Niño",
       "cargo": "Profesora Titular",
       "imagen": "media/prof-15.webp",
+      "areas": [
+        "Educación inicial",
+        "Calidad de las interacciones",
+        "Medición de la calidad educativa"
+      ],
+      "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/ana-maria-velasquez",
       "bio": [
         "Profesora Titular y codirectora del grupo de investigación Educación para la primera infancia. Es Psicóloga de la Universidad de los Andes, obtuvo su doctorado en la Escuela de Educación de la Universidad de Pittsburgh (EE.UU.) y tiene una Maestría en Psicología y Educación y una especialización en Estudios Latinoamericanos de la misma institución.",
         "Su área de experticia está en la Educación Inicial. Tiene una larga experiencia documentando la calidad de las interacciones y es reconocida por su liderazgo en los procesos de evaluación y medición de la calidad de la educación inicial y el desarrollo infantil en Colombia y América Latina. Dirigió la medición nacional de la calidad de la educación inicial de Colombia y ha codirigido las evaluaciones de los programas de desarrollo profesional de aeioTU.",
@@ -2834,6 +2857,12 @@ window.OFERTA = {
       "nombre": "Paula Bibiana Garcia Cardona",
       "cargo": "Profesora Asociada",
       "imagen": "media/prof-14.webp",
+      "areas": [
+        "Neurociencias y educación",
+        "Bilingüismo",
+        "Neurocognición"
+      ],
+      "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/paula-garcia",
       "bio": [
         "Áreas de interés: Neurocognición, Neurociencias y Educación, Bilingüismo, Percepción del habla en condiciones acústicas adversas, Electroencefalografía – potenciales relacionados a eventos cognitivos."
       ]
@@ -2843,6 +2872,12 @@ window.OFERTA = {
       "nombre": "Nataly Obando Rozo",
       "cargo": "Profesora Asistente",
       "imagen": "media/prof-13.png",
+      "areas": [
+        "Educación en la adolescencia",
+        "Desarrollo socioemocional",
+        "Movilidad social"
+      ],
+      "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/nataly-obando",
       "bio": [
         "Nataly Obando Rozo es economista, Máster en Economía, Máster en Educación y PhD en Psicología Educativa. Se graduó como economista de la Universidad Nacional, obtuvo su primer máster en Economía en la Universidad del Rosario, un segundo máster en Educación en la Universidad de La Rioja, y completó su doctorado, con una beca Fulbright, en Psicología Educativa en la Universidad de Illinois en Chicago.",
         "En sus inicios como economista estudió temas del mercado y pobreza; en los últimos años ha enfocado su trabajo en educación durante la adolescencia, desarrollo socioemocional y movilidad social."
@@ -2853,6 +2888,12 @@ window.OFERTA = {
       "nombre": "Jose Dario Herrera Gonzalez",
       "cargo": "Profesor Asociado",
       "imagen": "media/prof-12.webp",
+      "areas": [
+        "Hermenéutica",
+        "Pedagogía",
+        "Ciencias sociales"
+      ],
+      "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/jose-dario-herrera",
       "bio": [
         "Doctor en Filosofía de la Universidad Nacional de Colombia. Ha sido autor, entre otros, de Comanche, comandante del Cartucho (Premio Nacional de Historias de Vida); La comprensión de lo social; Pensar la educación, hacer investigación, y de más de una treintena de artículos en el campo de la educación y las ciencias sociales. Sus áreas de investigación son la hermenéutica, la pedagogía y las ciencias sociales."
       ]
@@ -2862,6 +2903,12 @@ window.OFERTA = {
       "nombre": "Carolina Maldonado Carreño",
       "cargo": "Profesora Titular",
       "imagen": "media/prof-11.webp",
+      "areas": [
+        "Educación inicial",
+        "Calidad de las interacciones",
+        "Desarrollo infantil"
+      ],
+      "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/carolina-maldonado",
       "bio": []
     },
     {
@@ -2869,6 +2916,12 @@ window.OFERTA = {
       "nombre": "Gary Alberto Cifuentes Alvarez",
       "cargo": "Profesor Asociado",
       "imagen": "media/prof-10.webp",
+      "areas": [
+        "Innovación educativa",
+        "Evaluación de los aprendizajes",
+        "Tecnología y política educativa"
+      ],
+      "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/gary-cifuentes",
       "bio": [
         "Profesor asociado e investigador de la Facultad de Educación (Universidad de los Andes, Colombia) en la que ha trabajado por más de veinte (20) años. Es Doctor en Human Centered Communication and Informatics de la Universidad de Aalborg (Dinamarca).",
         "Dentro de sus libros más recientes se encuentran Lineamientos para investigar y evaluar innovaciones educativas (2018); Características individuales e institucionales que promueven la investigación y la innovación educativa en el Distrito Capital (2020); y Transformaciones que perduran: Orientaciones para garantizar la sostenibilidad de una innovación educativa (2024).",
@@ -2880,6 +2933,12 @@ window.OFERTA = {
       "nombre": "Mariana Tafur",
       "cargo": "Profesora Asociada",
       "imagen": "media/prof-9.webp",
+      "areas": [
+        "Educación STEM",
+        "Aprendizaje colaborativo",
+        "Evaluación del aprendizaje"
+      ],
+      "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/mariana-tafur",
       "bio": [
         "Doctora en Educación en Ingeniería de la Universidad de Purdue, Indiana-USA; Magíster en Educación e Ingeniera Electrónica de la Universidad de los Andes, Bogotá-Colombia. Becaria Fulbright en 2010.",
         "Con más de 20 años de experiencia en educación en ciencia, tecnología, ingeniería y matemáticas (educación STEM) he participado en grupos de educación e investigación nacionales como Pequeños Científicos, Lidie, y Educación y evaluación en las disciplinas; así como en grupos internacionales como Inspire y Freeform Classroom.",
@@ -2891,6 +2950,11 @@ window.OFERTA = {
       "nombre": "Pedro Gómez",
       "cargo": "Profesor Visitante",
       "imagen": "media/prof-8.webp",
+      "areas": [
+        "Didáctica de la matemática",
+        "Formación de profesores de matemáticas"
+      ],
+      "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/pedro-gomez",
       "bio": [
         "Pedro Gómez es licenciado en Matemáticas e Ingeniero Industrial de la Universidad de los Andes; obtuvo un Master of Arts en Economía en The University of Kent at Canterbury, un Master of Science en Lógica y Método Científico en The London School of Economics, y un Diplome d'Etudes Approfondies en Sociología en la Universidad París III. Es doctor en Matemáticas (especialidad Didáctica de la Matemática) de la Universidad de Granada, España.",
         "Fue editor de la revista PNA durante 10 años. Actualmente es profesor de la Universidad de los Andes, director de \"una empresa docente\", director del proyecto Funes y director de la maestría en Educación Matemática. Pedro Gómez es autor de varios libros de texto de matemáticas y de didáctica de la matemática. Su trabajo gira alrededor de la formación de profesores de matemáticas."
@@ -2901,6 +2965,12 @@ window.OFERTA = {
       "nombre": "Nancy Palacios Mena",
       "cargo": "Profesora Asociada",
       "imagen": "media/prof-7.webp",
+      "areas": [
+        "Enseñanza de las ciencias sociales",
+        "Prácticas pedagógicas",
+        "Formación de maestros"
+      ],
+      "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/nancy-palacios",
       "bio": [
         "Nancy Palacios Mena hace parte del grupo de investigación de Políticas Educativas y Vida Escolar. Sus áreas de interés son: La enseñanza y el aprendizaje de las ciencias sociales en primaria y secundaria, el desarrollo de competencias en la educación básica, la relación entre prácticas pedagógicas y aprendizaje, las prácticas pedagógicas etnoeducativas, y la formación de maestros. Actualmente es la directora de Licenciaturas."
       ]
@@ -2910,6 +2980,12 @@ window.OFERTA = {
       "nombre": "Eduardo Escallon Largacha",
       "cargo": "Profesor Asociado",
       "imagen": "media/prof-6.webp",
+      "areas": [
+        "Currículo y pedagogía",
+        "Educación inicial",
+        "Educación ciudadana"
+      ],
+      "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/eduardo-escallon",
       "bio": [
         "Eduardo Escallón es Profesor Asociado y codirector del grupo de investigación Educación para la primera infancia. Historiador y doctor en Literaturas y Lenguas Romances. Fundó y dirigió el Centro de Español de la Universidad de los Andes, dirigió el Centro de Investigación y Formación en Educación – CIFE – y lideró la creación de la Facultad de Educación.",
         "Como primer Decano dirigió la creación y puesta en marcha de las nueve Licenciaturas que ofrece la Facultad, de la Escuela de Posgrados, y del Centro de Evaluación y se enfocó en dignificar la profesión docente en Colombia. Es autor de varios artículos académicos relacionados con currículo y pedagogía y como escritor ha publicado varias obras.",
@@ -2921,6 +2997,12 @@ window.OFERTA = {
       "nombre": "Jorge Grant Baxter",
       "cargo": "Profesor Asociado",
       "imagen": "media/prof-5.webp",
+      "areas": [
+        "Políticas públicas en educación",
+        "Educación y desarrollo",
+        "Educación y democracia"
+      ],
+      "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/jorge-baxter",
       "bio": [
         "Áreas de interés: Educación, Análisis de políticas públicas en educación, Gobernabilidad y reformas educativas, Participación social en educación, Cooperación internacional en educación, Educación y desarrollo, Educación y democracia, Comunicación y salud, Cine y educación."
       ]
@@ -2950,12 +3032,23 @@ window.OFERTA = {
       "id": "p1",
       "nombre": "Edwin Giovanni Ussa Valderrama",
       "cargo": "Profesor de Cátedra",
+      "areas": [
+        "Análisis de datos en educación",
+        "Políticas públicas"
+      ],
+      "perfil": "https://educacion.uniandes.edu.co/es/comunidad/equipo/edwin-giovanni-ussa-valderrama",
       "bio": []
     },
     {
       "id": "pmwut82suzys",
       "nombre": "Irma Alicia Flores Hinojos",
       "imagen": "media/prof-irma.webp",
+      "areas": [
+        "Formación de maestros",
+        "Investigación-acción",
+        "Educación comunitaria"
+      ],
+      "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/irma-flores",
       "bio": []
     },
     {

@@ -320,10 +320,11 @@ function renderProfes() {
   const profes = PROFS.filter(p => cursosDe(p.id).length);   // solo quienes dictan algún curso visible en el periodo
   const cards = profes.map((p, i) => {
     const n = cursosDe(p.id).length;
+    const areas = (p.areas || []).slice(0, 3);   // máximo 3; sin áreas, se muestra el número de cursos
     const ph = p.imagen ? '<img src="' + esc(p.imagen) + '" alt="" loading="lazy">' : '<span class="ini display">' + esc(iniciales(p.nombre)) + '</span>';
     return '<button class="pcard" style="--i:' + Math.min(i, 11) + '" onclick="openProf(' + jsq(p.id) + ')"><div class="ph">' + ph + '</div>'
       + '<div><p class="pn display">' + esc(p.nombre) + '</p>' + (p.cargo ? '<p class="pr">' + esc(p.cargo) + '</p>' : '')
-      + (n ? '<p class="pc">' + n + (n === 1 ? ' curso' : ' cursos') + '</p>' : '') + '</div></button>';
+      + (areas.length ? '<div class="pareas">' + areas.map(a => '<span>' + esc(a) + '</span>').join('') + '</div>' : (n ? '<p class="pc">' + n + (n === 1 ? ' curso' : ' cursos') + '</p>' : '')) + '</div></button>';
   }).join('');
   app.innerHTML = header('profes') + '<div class="wrap' + entra() + '">'
     + '<div class="sechead"><h2 class="display">' + encabezado('Profes de la Facu', 'Profes de la <em>Facu</em>') + '</h2><p>' + profes.length + ' profesores</p></div>'
@@ -419,6 +420,8 @@ function openProf(id) {
   mountDrawer('<div class="top"><button class="closeb g" onclick="closeDrawer()">←</button>' + (p.cargo ? '<span class="rankpill">' + esc(p.cargo) + '</span>' : '') + '</div>'
     + (p.imagen ? '<div class="pdphoto"><img src="' + esc(p.imagen) + '" alt=""></div>' : '<div class="pdphoto"><div class="fallback"><span>' + esc(iniciales(p.nombre)) + '</span></div></div>')
     + '<div class="dpad"><h2 class="dtitle display">' + esc(p.nombre) + '</h2>'
+    + ((p.areas || []).length ? '<div class="pareas" style="margin-top:12px">' + p.areas.slice(0, 3).map(a => '<span>' + esc(a) + '</span>').join('') + '</div>' : '')
+    + (p.linkedin || p.perfil ? '<div class="plinks">' + (p.linkedin ? '<a href="' + esc(p.linkedin) + '" target="_blank" rel="noopener">LinkedIn ↗</a>' : '') + (p.perfil ? '<a href="' + esc(p.perfil) + '" target="_blank" rel="noopener">Perfil en la Facultad ↗</a>' : '') + '</div>' : '')
     + (p.bio && p.bio.length ? '<div style="margin-top:20px;border-top:1px solid #f0f0f0;padding-top:20px">' + parrafos(p.bio) + '</div>' : '')
     + cursosHtml + '</div>');
 }

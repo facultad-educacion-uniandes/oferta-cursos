@@ -23,7 +23,7 @@
   ];
   const CONCENTRACIONES = ["Bienestar, Convivencia y Justicia Social", "Desarrollo y Educación Inicial", "Innovación Curricular y Pedagógica", "Liderazgo y Política Educativa"];
   const CAMPOS_CURSO = ["id", "oculto", "titulo", "titulo2", "categoria", "tipo", "track", "codigo", "creditos", "semanas", "modalidad", "imagen", "descripcion", "prerrequisitos", "fijarPrerrequisitos", "correquisitos", "observaciones", "concentraciones", "obligatoriaEn", "electivaEn", "secciones"];
-  const CAMPOS_PROFE = ["id", "oculto", "nombre", "cargo", "imagen", "bio"];
+  const CAMPOS_PROFE = ["id", "oculto", "nombre", "cargo", "imagen", "areas", "linkedin", "perfil", "bio"];
 
   const LS = (() => { try { localStorage.setItem("__t", "1"); localStorage.removeItem("__t"); return localStorage; } catch (e) { return null; } })();
 
@@ -447,6 +447,18 @@
     g.className = "ad-rejilla";
     g.appendChild(campo("Nombre", texto(p.nombre, (v) => { p.nombre = v; $("#form-profe h2").textContent = v || "Nuevo profesor"; }), null, true));
     g.appendChild(campo("Cargo", texto(p.cargo, (v) => { p.cargo = v; }, { placeholder: "Profesora Asociada" }), null, true));
+    const areas = document.createElement("div");
+    areas.className = "ad-rejilla";
+    const leerAreas = () => {   // se leen las tres casillas juntas: borrar una no corre las demás
+      const lista = [...areas.querySelectorAll("input")].map((x) => x.value.trim()).filter(Boolean);
+      if (lista.length) p.areas = lista; else delete p.areas;
+    };
+    [0, 1, 2].forEach((i) => areas.appendChild(campo("Área " + (i + 1), texto((p.areas || [])[i], leerAreas,
+      { placeholder: ["Educación inicial", "Formación ciudadana", "Innovación educativa"][i], repintar: false }))));
+    g.appendChild(campo("Áreas en las que se especializa (máximo 3)", areas, "Se muestran como etiquetas en la tarjeta del profesor. Frases cortas, de 2 a 4 palabras.", true));
+    const url = (v) => { v = v.trim(); return v && !/^https?:\/\//i.test(v) ? "https://" + v : v; };
+    g.appendChild(campo("LinkedIn (opcional)", texto(p.linkedin, (v) => { p.linkedin = url(v); }, { placeholder: "https://www.linkedin.com/in/…", repintar: false }), "Se muestra como botón en la ficha del profesor."));
+    g.appendChild(campo("Perfil en la página de la Facultad (opcional)", texto(p.perfil, (v) => { p.perfil = url(v); }, { placeholder: "https://educacion.uniandes.edu.co/es/comunidad/profes/…", repintar: false })));
     g.appendChild(campo("Biografía", texto((p.bio || []).join("\n\n"), (v) => { p.bio = parrafos(v); }, { area: true, repintar: false }), "Separa los párrafos con una línea en blanco.", true));
     f.appendChild(g);
     f.insertAdjacentHTML("beforeend", `<p class="ad-seccion">Foto</p>`);
