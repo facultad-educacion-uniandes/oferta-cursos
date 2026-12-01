@@ -364,6 +364,7 @@ function closeDrawer(instantaneo) {
   setTimeout(() => b.remove(), 260);
 }
 // Temas: la misma lista (O.temas) etiqueta a profes (p.areas) y cursos (c.temas); tocar uno muestra todo lo relacionado
+const capital = (t) => { t = String(t || '').toLowerCase(); return t.charAt(0).toUpperCase() + t.slice(1); };   // «MIÉRCOLES» → «Miércoles»
 const temasDe = (x) => (x.areas || x.temas || []).slice(0, 3);
 // Las tarjetas no son <button> (adentro van los botones de tema): Enter o espacio las abren como un botón
 function teclaTarjeta(e, el) { if ((e.key === 'Enter' || e.key === ' ') && e.target === el) { e.preventDefault(); el.click(); } }
@@ -393,7 +394,7 @@ function openCourse(id) {
   const c = CURSOS.find(x => x.id === id);
   if (!c) return;
   if (Date.now() - cuposIntento > 30000) pedirCupos();   // al abrir una ficha, lectura reciente
-  const metaPrim = [c.codigo, c.semanas ? c.semanas + ' SEMANAS' : null, c.creditos ? c.creditos + ' CRD' : null].filter(Boolean);
+  const metaPrim = [c.codigo, c.semanas ? c.semanas + ' semanas' : null, c.creditos ? c.creditos + (c.creditos === 1 ? ' crédito' : ' créditos') : null].filter(Boolean);
   const metaSec = c.modalidad ? [MODLABEL[c.modalidad] || c.modalidad] : [];
   let secHtml = '';
   if (c.secciones.length) {
@@ -404,7 +405,7 @@ function openCourse(id) {
       const cs = cuposSpan([s], 'cupos-sec'); if (cs) hdr.push(cs);
       if (hdr.length) h += '<div style="display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap">' + hdr.join('') + '</div>';
       if (s.nota) h += '<div class="snota">' + esc(s.nota) + '</div>';
-      if ((s.horario || []).length) h += '<div class="slotwrap">' + s.horario.map(b => '<div class="slot"><div class="d display">' + esc(b.dia) + '</div><div class="h">' + esc(b.inicio) + ' – ' + esc(b.fin) + '</div></div>').join('') + '</div>';
+      if ((s.horario || []).length) h += '<div class="slotwrap">' + s.horario.map(b => '<div class="slot"><div class="d display">' + esc(capital(b.dia)) + '</div><div class="h">' + esc(b.inicio) + ' – ' + esc(b.fin) + '</div></div>').join('') + '</div>';
       const ps = profsDe(s);
       if (ps.length) h += '<div style="display:flex;flex-wrap:wrap;gap:4px 12px">' + ps.map(p => '<button class="proflink" onclick="openProf(' + jsq(p.id) + ')">' + esc(p.nombre) + (p.cargo ? ' · ' + esc(p.cargo) : '') + '</button>').join('') + '</div>';
       return h + '</div>';
@@ -425,7 +426,7 @@ function openCourse(id) {
   mountDrawer('<div class="top"><button class="closeb k" onclick="closeDrawer()">←</button><span class="badge cat" style="padding:6px 16px">' + esc(c.tipo) + '</span></div>'
     + (c.imagen ? '<div class="pdphoto"><img src="' + esc(c.imagen) + '" alt=""></div>' : '')
     + '<div class="dpad"><h2 class="dtitle display">' + esc(tit(c.titulo)) + (c.titulo2 ? '<br>' + esc(tit(c.titulo2)) : '') + '</h2>'
-    + ((metaPrim.length || metaSec.length) ? '<div class="dmeta">' + (metaPrim.length ? '<div>' + metaPrim.map(esc).join('  |  ') + '</div>' : '') + (metaSec.length ? '<div>' + metaSec.map(esc).join('  |  ') + '</div>' : '') + '</div>' : '')
+    + ((metaPrim.length || metaSec.length) ? '<div class="dmeta">' + (metaPrim.length ? '<div>' + metaPrim.map(esc).join(' · ') + '</div>' : '') + (metaSec.length ? '<div>' + metaSec.map(esc).join(' · ') + '</div>' : '') + '</div>' : '')
     + temaChips((c.temas || []).slice(0, 3), true)
     + secHtml + (c.descripcion && c.descripcion.length ? '<div style="margin-top:24px">' + parrafos(c.descripcion) + '</div>' : '') + reqTags + info + '</div>');
 }
@@ -434,7 +435,7 @@ function openProf(id) {
   if (!p) return;
   const cursos = cursosDe(id);
   const item = (c, dark) => '<button class="courselink" onclick="openCourse(' + jsq(c.id) + ')"><span class="pt ' + (dark ? 'k' : 'g') + '">' + esc(c.tipo) + '</span><span class="ct display">' + esc(tit(c.titulo)) + '</span>' + (c.codigo ? '<span class="cc">' + esc(c.codigo) + '</span>' : '') + '</button>';
-  const grupo = (titulo, lista, dark, mb) => lista.length ? '<div' + (mb ? ' style="margin-bottom:16px"' : '') + '><p class="grouplabel">' + titulo + '</p><div style="display:flex;flex-direction:column;gap:8px">' + lista.map(c => item(c, dark)).join('') + '</div></div>' : '';
+  const grupo = (titulo, lista, dark, mb) => lista.length ? '<div' + (mb ? ' style="margin-bottom:16px"' : '') + '><p class="grouplabel sub">' + titulo + '</p><div style="display:flex;flex-direction:column;gap:8px">' + lista.map(c => item(c, dark)).join('') + '</div></div>' : '';
   const preg = cursos.filter(c => c.categoria === 'pregrado'), posg = cursos.filter(c => c.categoria === 'posgrado');
   const cursosHtml = cursos.length ? '<div style="margin-top:32px"><p class="grouplabel">Cursos que dicta</p>' + grupo('Pregrado', preg, false, true) + grupo('Posgrado', posg, true) + '</div>' : '';
   mountDrawer('<div class="top"><button class="closeb g" onclick="closeDrawer()">←</button>' + (p.cargo ? '<span class="rankpill">' + esc(p.cargo) + '</span>' : '') + '</div>'
