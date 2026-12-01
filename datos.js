@@ -2589,6 +2589,7 @@ window.OFERTA = {
     {
       "id": "cmwut82swire",
       "titulo": "DESARROLLO HUMANO Y EDUCACIÓN",
+      "titulo2": "Desarrollo y Educación Inicial e Innvocación Curricular y Pedagógica",
       "categoria": "posgrado",
       "tipo": "MS",
       "codigo": "EDUC-4118",
@@ -2620,7 +2621,9 @@ window.OFERTA = {
     },
     {
       "id": "cmwut82swgoy",
+      "oculto": true,
       "titulo": "EDUCACIÓN PROPIA, INTERCULTURAL Y ANTIRRACISTA",
+      "titulo2": "Innovación Curricular y Pedagógica",
       "categoria": "posgrado",
       "tipo": "MS",
       "track": "profundizacion",
@@ -2655,6 +2658,7 @@ window.OFERTA = {
     {
       "id": "cmwut82sxxgd",
       "titulo": "BIENESTAR Y APRENDIZAJE SOCIOEMOCIONAL",
+      "titulo2": "Bienestar, Convivencia y Justicia Social",
       "categoria": "posgrado",
       "tipo": "MS",
       "codigo": "EDUC-4127",
@@ -2687,6 +2691,7 @@ window.OFERTA = {
     {
       "id": "cmwut82sx2xs",
       "titulo": "EDUCACIÓN EN EMERGENCIAS",
+      "titulo2": "Liderazgo y Política Educativa e Innovación Currícular y Pedagógica",
       "categoria": "posgrado",
       "tipo": "MS",
       "codigo": "EDUC-4128",
@@ -2720,6 +2725,7 @@ window.OFERTA = {
     {
       "id": "cmwut82sx1nx",
       "titulo": "MENTALIDAD DE CRECIMIENTO PARA LIDERES",
+      "titulo2": "Liderazgo y Política Educativa y Bienestar, Convivencia y Justicia Social",
       "categoria": "posgrado",
       "tipo": "MS",
       "codigo": "EDUC-4129",
