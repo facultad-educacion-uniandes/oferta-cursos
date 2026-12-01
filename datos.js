@@ -3221,6 +3221,7 @@ window.OFERTA = {
       "id": "p1",
       "nombre": "Edwin Giovanni Ussa Valderrama",
       "cargo": "Profesor de Cátedra",
+      "imagen": "media/prof-edwin.webp",
       "areas": [
         "Política y liderazgo",
         "Investigación educativa"
