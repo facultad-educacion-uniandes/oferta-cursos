@@ -2803,6 +2803,7 @@ window.OFERTA = {
         "Mentalidad de crecimiento",
         "Lenguas e interculturalidad"
       ],
+      "linkedin": "https://co.linkedin.com/in/isabeltejadasanchez",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/isabel-tejada",
       "bio": [
         "Áreas de interés investigativo: Adquisición de lenguas (segundas, adicionales) en contextos educativos. Interculturalidad y educación. Mentalidad de crecimiento (Growth Mindset). Currículo bilingüe y multilingüe. Pedagogía y didáctica de las lenguas. Análisis del discurso. Investigación acción y formación docente. Política Lingüística."
@@ -2845,6 +2846,7 @@ window.OFERTA = {
         "Calidad de las interacciones",
         "Medición de la calidad educativa"
       ],
+      "linkedin": "https://co.linkedin.com/in/ana-velasquez-phd",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/ana-maria-velasquez",
       "bio": [
         "Profesora Titular y codirectora del grupo de investigación Educación para la primera infancia. Es Psicóloga de la Universidad de los Andes, obtuvo su doctorado en la Escuela de Educación de la Universidad de Pittsburgh (EE.UU.) y tiene una Maestría en Psicología y Educación y una especialización en Estudios Latinoamericanos de la misma institución.",
@@ -2862,6 +2864,7 @@ window.OFERTA = {
         "Bilingüismo",
         "Neurocognición"
       ],
+      "linkedin": "https://co.linkedin.com/in/paulabgarciacardona",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/paula-garcia",
       "bio": [
         "Áreas de interés: Neurocognición, Neurociencias y Educación, Bilingüismo, Percepción del habla en condiciones acústicas adversas, Electroencefalografía – potenciales relacionados a eventos cognitivos."
@@ -2877,6 +2880,7 @@ window.OFERTA = {
         "Desarrollo socioemocional",
         "Movilidad social"
       ],
+      "linkedin": "https://co.linkedin.com/in/nataly-obando-r",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/nataly-obando",
       "bio": [
         "Nataly Obando Rozo es economista, Máster en Economía, Máster en Educación y PhD en Psicología Educativa. Se graduó como economista de la Universidad Nacional, obtuvo su primer máster en Economía en la Universidad del Rosario, un segundo máster en Educación en la Universidad de La Rioja, y completó su doctorado, con una beca Fulbright, en Psicología Educativa en la Universidad de Illinois en Chicago.",
@@ -2908,6 +2912,7 @@ window.OFERTA = {
         "Calidad de las interacciones",
         "Desarrollo infantil"
       ],
+      "linkedin": "https://co.linkedin.com/in/carolina-maldonado-carre%C3%B1o-370856379",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/carolina-maldonado",
       "bio": []
     },
@@ -2921,6 +2926,7 @@ window.OFERTA = {
         "Evaluación de los aprendizajes",
         "Tecnología y política educativa"
       ],
+      "linkedin": "https://co.linkedin.com/in/garycifuentes",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/gary-cifuentes",
       "bio": [
         "Profesor asociado e investigador de la Facultad de Educación (Universidad de los Andes, Colombia) en la que ha trabajado por más de veinte (20) años. Es Doctor en Human Centered Communication and Informatics de la Universidad de Aalborg (Dinamarca).",
@@ -2938,6 +2944,7 @@ window.OFERTA = {
         "Aprendizaje colaborativo",
         "Evaluación del aprendizaje"
       ],
+      "linkedin": "https://co.linkedin.com/in/mariana-tafur-824aa61a",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/mariana-tafur",
       "bio": [
         "Doctora en Educación en Ingeniería de la Universidad de Purdue, Indiana-USA; Magíster en Educación e Ingeniera Electrónica de la Universidad de los Andes, Bogotá-Colombia. Becaria Fulbright en 2010.",
@@ -2954,6 +2961,7 @@ window.OFERTA = {
         "Didáctica de la matemática",
         "Formación de profesores de matemáticas"
       ],
+      "linkedin": "https://co.linkedin.com/in/pedro-g%C3%B3mez-3560b9448",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/pedro-gomez",
       "bio": [
         "Pedro Gómez es licenciado en Matemáticas e Ingeniero Industrial de la Universidad de los Andes; obtuvo un Master of Arts en Economía en The University of Kent at Canterbury, un Master of Science en Lógica y Método Científico en The London School of Economics, y un Diplome d'Etudes Approfondies en Sociología en la Universidad París III. Es doctor en Matemáticas (especialidad Didáctica de la Matemática) de la Universidad de Granada, España.",
@@ -2970,6 +2978,7 @@ window.OFERTA = {
         "Prácticas pedagógicas",
         "Formación de maestros"
       ],
+      "linkedin": "https://co.linkedin.com/in/nancy-palacios-mena-ph-d-a1204839a",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/nancy-palacios",
       "bio": [
         "Nancy Palacios Mena hace parte del grupo de investigación de Políticas Educativas y Vida Escolar. Sus áreas de interés son: La enseñanza y el aprendizaje de las ciencias sociales en primaria y secundaria, el desarrollo de competencias en la educación básica, la relación entre prácticas pedagógicas y aprendizaje, las prácticas pedagógicas etnoeducativas, y la formación de maestros. Actualmente es la directora de Licenciaturas."
@@ -2985,6 +2994,7 @@ window.OFERTA = {
         "Educación inicial",
         "Educación ciudadana"
       ],
+      "linkedin": "https://co.linkedin.com/in/eduardo-escall%C3%B3n-554b063aa",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/eduardo-escallon",
       "bio": [
         "Eduardo Escallón es Profesor Asociado y codirector del grupo de investigación Educación para la primera infancia. Historiador y doctor en Literaturas y Lenguas Romances. Fundó y dirigió el Centro de Español de la Universidad de los Andes, dirigió el Centro de Investigación y Formación en Educación – CIFE – y lideró la creación de la Facultad de Educación.",
@@ -3002,6 +3012,7 @@ window.OFERTA = {
         "Educación y desarrollo",
         "Educación y democracia"
       ],
+      "linkedin": "https://co.linkedin.com/in/jorge-baxter-65127717",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/jorge-baxter",
       "bio": [
         "Áreas de interés: Educación, Análisis de políticas públicas en educación, Gobernabilidad y reformas educativas, Participación social en educación, Cooperación internacional en educación, Educación y desarrollo, Educación y democracia, Comunicación y salud, Cine y educación."
@@ -3036,6 +3047,7 @@ window.OFERTA = {
         "Análisis de datos en educación",
         "Políticas públicas"
       ],
+      "linkedin": "https://co.linkedin.com/in/edwin-ussa-valderrama-691441252",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/equipo/edwin-giovanni-ussa-valderrama",
       "bio": []
     },
@@ -3048,6 +3060,7 @@ window.OFERTA = {
         "Investigación-acción",
         "Educación comunitaria"
       ],
+      "linkedin": "https://co.linkedin.com/in/irma-alicia-flores-hinojos-25a9a348",
       "perfil": "https://educacion.uniandes.edu.co/es/comunidad/profes/irma-flores",
       "bio": []
     },
@@ -3059,6 +3072,7 @@ window.OFERTA = {
     {
       "id": "pmwut82sxdtl",
       "nombre": "Luz Adriana Osorio Gomez",
+      "linkedin": "https://co.linkedin.com/in/luz-adriana-osorio-g%C3%B3mez-18710228",
       "bio": []
     }
   ],
