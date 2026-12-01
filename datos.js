@@ -3052,7 +3052,7 @@ window.OFERTA = {
       "id": "p13",
       "nombre": "Nataly Obando Rozo",
       "cargo": "Profesora Asistente",
-      "imagen": "media/prof-13.png",
+      "imagen": "media/prof-p13-taller.webp",
       "areas": [
         "Bienestar y socioemocional",
         "Aprendizaje y desarrollo"
