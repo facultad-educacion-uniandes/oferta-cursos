@@ -164,32 +164,36 @@ function render() {
   else if (state.view === 'profes') renderProfes();
   else if (state.view === 'pensums') renderPensums();
   animar = false;
+  prepararArtes();
   pintarCupos();
 }
-/* Detalles animados sobre las ilustraciones de manos (posiciones en % de la imagen 1792×768).
-   La imagen no se mueve: solo burbujas, brillos, destellos, arena, gotas o papeles. */
-const FX_MANOS = {
-  quimica: [['burbuja', 56, 44, 0], ['burbuja', 58.5, 46, 1.1], ['burbuja', 55, 47, 2.2], ['burbuja', 57.5, 43, 3.1]],
-  filosofia: [['brillo', 59, 23, 0, 16]],
-  fisica: [['barrido', 57, 2, 0, 43, 48], ['chispa', 55, 26, .4]],
-  historia: [['arena', 56.3, 33, 0], ['arena', 56.3, 33, .45], ['arena', 56.3, 33, .9]],
-  artes: [['gota', 65.6, 10, 0], ['chispa', 52, 18, 1.2]],
-  biologia: [['chispa', 61, 9, 0], ['chispa', 68, 34, .9], ['chispa', 49, 20, 1.7]],
-  infantil: [['chispa', 76, 20, 0], ['chispa', 70, 33, 1.1]],
-  'espanol-filologia': [['chispa', 84, 12, 0], ['chispa', 79, 20, 1]],
-  matematicas: [['chispa', 66, 40, 0], ['chispa', 60, 78, 1.2]],
-  'ms-profundizacion': [['brillo', 68, 13, 0, 9], ['chispa', 72, 7, .8]],
-  'ms-investigacion': [['barrido', 53.5, 10, 0, 13, 32, true]],
-  'esp-innovacion': [['chispa', 66, 14, 0], ['chispa', 57, 28, 1]],
-  'esp-liderazgo': [['brillo', 55, 25, 0, 14], ['chispa', 63, 12, 1]],
-  'ms-matematica': [['chispa', 50, 22, 0], ['chispa', 72, 50, 1.1]],
-  doctorado: [['papel', 52, 45, 0], ['papel', 56, 43, 1.6], ['papel', 49, 47, 3.2]]
+/* Ilustraciones de manos por capas (media/manos): fondo quieto + mano(s) que se balancean desde la muñeca
+   + objetos sueltos que flotan, destellos que laten, gota que cae del pincel, burbujas que suben, rayos que vibran.
+   Las capas se separaron de las imágenes de Figma por el color plano del fondo (bordes sin el color del fondo,
+   para que no queden halos). Posiciones en % de la imagen. Se animan solo cuando todas sus capas cargaron. */
+const CAPAS_MANOS = {"artes":[{"f":"mano-artes-m1.webp","t":"mano","ox":44.9,"d":0.0,"hijos":[{"f":"mano-artes-gota.webp","t":"gota","cx":65.64,"top":10.68}]},{"f":"mano-artes-s1.webp","t":"flota","cx":52.8,"cy":22.52,"d":0.0},{"f":"mano-artes-s2.webp","t":"flota","cx":70.29,"cy":24.98,"d":0.7},{"f":"mano-artes-s3.webp","t":"flota","cx":66.01,"cy":41.69,"d":1.4}],"biologia":[{"f":"mano-biologia-m1.webp","t":"mano","ox":40.1,"d":0.0},{"f":"mano-biologia-s1.webp","t":"flota","cx":50.71,"cy":27.36,"d":0.0},{"f":"mano-biologia-s2.webp","t":"flota","cx":66.81,"cy":40.13,"d":0.7}],"infantil":[{"f":"mano-infantil-s1.webp","t":"flota","cx":73.68,"cy":27.23,"d":0.0}],"espanol-filologia":[{"f":"mano-espanol-filologia-m1.webp","t":"mano","ox":44.8,"d":0.0}],"filosofia":[{"f":"mano-filosofia-m1.webp","t":"mano","ox":46.0,"d":0.0}],"historia":[{"f":"mano-historia-m1.webp","t":"mano","ox":43.7,"d":0.0}],"matematicas":[{"f":"mano-matematicas-m1.webp","t":"mano","ox":39.0,"d":0.0}],"quimica":[{"f":"mano-quimica-m1.webp","t":"mano","ox":43.2,"d":0.0,"hijos":[{"f":"mano-quimica-b1.webp","t":"burbuja","cx":57.25,"cy":20.51,"d":0.0},{"f":"mano-quimica-b2.webp","t":"burbuja","cx":57.97,"cy":24.36,"d":0.55},{"f":"mano-quimica-b3.webp","t":"burbuja","cx":56.75,"cy":30.02,"d":1.1},{"f":"mano-quimica-b4.webp","t":"burbuja","cx":57.87,"cy":34.26,"d":1.65},{"f":"mano-quimica-b5.webp","t":"burbuja","cx":56.96,"cy":39.22,"d":2.2},{"f":"mano-quimica-b6.webp","t":"burbuja","cx":58.29,"cy":43.64,"d":2.75},{"f":"mano-quimica-b7.webp","t":"burbuja","cx":56.43,"cy":49.32,"d":3.3}]}],"ms-profundizacion":[{"f":"mano-ms-profundizacion-m1.webp","t":"mano","ox":41.2,"d":0.0},{"f":"mano-ms-profundizacion-s1.webp","t":"pulso","cx":68.79,"cy":15.01}],"ms-investigacion":[{"f":"mano-ms-investigacion-m1.webp","t":"mano","ox":41.0,"d":0.0}],"esp-innovacion":[{"f":"mano-esp-innovacion-m1.webp","t":"mano","ox":50.7,"d":0.0}],"esp-liderazgo":[{"f":"mano-esp-liderazgo-m1.webp","t":"mano","ox":48.6,"d":0.0},{"f":"mano-esp-liderazgo-s1.webp","t":"late","cx":51.58,"cy":24.07,"d":0.0}],"ms-matematica":[{"f":"mano-ms-matematica-m1.webp","t":"mano","ox":46.4,"d":0.0},{"f":"mano-ms-matematica-s1.webp","t":"flota","cx":47.77,"cy":15.11,"d":0.0},{"f":"mano-ms-matematica-s2.webp","t":"flota","cx":46.22,"cy":21.87,"d":0.7}],"doctorado":[{"f":"mano-doctorado-m1.webp","t":"mano","ox":42.0,"d":0.0},{"f":"mano-doctorado-s1.webp","t":"flota","cx":70.68,"cy":13.28,"d":0.0},{"f":"mano-doctorado-s2.webp","t":"flota","cx":62.17,"cy":24.0,"d":0.7},{"f":"mano-doctorado-s3.webp","t":"flota","cx":67.68,"cy":34.59,"d":1.4},{"f":"mano-doctorado-s4.webp","t":"flota","cx":57.6,"cy":39.45,"d":2.1},{"f":"mano-doctorado-s5.webp","t":"flota","cx":72.13,"cy":38.95,"d":2.8}]};
+const capaHtml = (c, extra) => {
+  const v = [];
+  if (c.ox != null) v.push('--ox:' + c.ox + '%');
+  if (c.oy != null) v.push('--oy:' + c.oy + '%');
+  if (c.cx != null) v.push('--cx:' + c.cx + '%');
+  if (c.cy != null) v.push('--cy:' + c.cy + '%');
+  if (c.top != null) v.push('--top:' + c.top + '%');
+  if (c.d) v.push('--d:' + c.d + 's');
+  return '<span class="capa ' + c.t + '" style="' + v.join(';') + '"><img src="media/manos/' + c.f + '" alt="" decoding="async">' + (extra || '') + '</span>';
 };
-function efectosMano(id) {
-  return (FX_MANOS[id] || []).map(([t, x, y, d, a, b, red]) => {
-    const st = 'left:' + x + '%;top:' + y + '%;animation-delay:' + d + 's' + (a ? ';--a:' + a + '%' : '') + (b ? ';--b:' + b + '%' : '');
-    return '<i class="fx fx-' + t + (red ? ' red' : '') + '" style="' + st + '"></i>';
-  }).join('');
+function arteMano(id) {
+  const capas = CAPAS_MANOS[id];
+  if (!capas) return '<span class="capa todo"><img src="media/manos/mano-' + id + '.webp" alt="" decoding="async"></span>';   // sin capas (Física): todo el conjunto se mueve suave
+  const arena = id === 'historia' ? [0, .45, .9].map((d) => '<i class="fx fx-arena" style="left:56.3%;top:33%;animation-delay:' + d + 's"></i>').join('') : '';
+  return '<img src="media/manos/mano-' + id + '-fondo.webp" alt="" decoding="async">'
+    + capas.map((c, i) => capaHtml(c, (c.hijos || []).map((h) => capaHtml(h)).join('') + (i === 0 ? arena : ''))).join('');
+}
+/* Cada ilustración arranca cuando sus capas están listas: evita piezas a medio cargar o animaciones desfasadas. */
+function prepararArtes() {
+  app.querySelectorAll('.pen-arte:not(.lista)').forEach((el) => {
+    Promise.all([...el.querySelectorAll('img')].map((i) => (i.decode ? i.decode() : Promise.resolve()).catch(() => {}))).then(() => el.classList.add('lista'));
+  });
 }
 const tabBtn = (v, l, active) => '<button class="tab' + (active === v ? ' active' : '') + '" onclick="go(\'' + v + '\')">' + l + '</button>';
 function header(active) {
@@ -226,7 +230,7 @@ function renderHomeFolleto() {
 
 function renderPensums() {
   const tarjeta = (p, i) => '<button class="pen-card" style="--c:' + p.color + ';--i:' + i + '" onclick="openPensum(' + jsq(p.id) + ')">'
-    + '<span class="pen-forma" aria-hidden="true">' + '<span class="pen-arte"><img src="media/manos/mano-' + p.id + '.webp" alt="" loading="lazy">' + efectosMano(p.id) + '</span>' + '</span>'
+    + '<span class="pen-forma" aria-hidden="true">' + '<span class="pen-arte">' + arteMano(p.id) + '</span>' + '</span>'
     + '<span class="pen-lic">' + esc(p.prefijo) + '</span><span class="pen-nom">' + esc(p.nombre) + '</span>'
     + '<span class="pen-meta">' + (p.meta ? esc(p.meta) : p.sem + ' semestres · ' + p.cr + ' créditos') + '</span>'
     + '<span class="pen-ver">Ver pensum</span></button>';
