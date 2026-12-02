@@ -205,7 +205,7 @@ window.OFERTA = {
     {
       "id": "c85",
       "oculto": true,
-      "titulo": "CBU -EXPERIMENTOS DE POLÍTICA SOCIAL: ¿QUÉ SABEMOS Y A DÓNDE VAMOS?",
+      "titulo": "CBU - EXPERIMENTOS DE POLÍTICA SOCIAL: ¿QUÉ SABEMOS Y A DÓNDE VAMOS?",
       "categoria": "pregrado",
       "tipo": "LIC",
       "codigo": "CBUT-1116",
@@ -332,7 +332,7 @@ window.OFERTA = {
     {
       "id": "c82",
       "oculto": true,
-      "titulo": "SEMILLERO DE INVESTIGACION",
+      "titulo": "SEMILLERO DE INVESTIGACIÓN",
       "categoria": "pregrado",
       "tipo": "LIC",
       "codigo": "EDUC-2000",
@@ -530,7 +530,7 @@ window.OFERTA = {
     {
       "id": "c76",
       "oculto": true,
-      "titulo": "EVALUACION DEL APRENDIZAJE",
+      "titulo": "EVALUACIÓN DEL APRENDIZAJE",
       "categoria": "pregrado",
       "tipo": "LIC",
       "codigo": "EDUC-2103",
@@ -1102,7 +1102,7 @@ window.OFERTA = {
     },
     {
       "id": "c64",
-      "titulo": "CURRICULO Y PEDAGOGIA",
+      "titulo": "CURRÍCULO Y PEDAGOGÍA",
       "categoria": "posgrado",
       "tipo": "MS",
       "codigo": "EDUC-4017",
@@ -1726,7 +1726,7 @@ window.OFERTA = {
     },
     {
       "id": "c32",
-      "titulo": "ELABORACION DE PROPUESTA I",
+      "titulo": "ELABORACIÓN DE PROPUESTA I",
       "categoria": "posgrado",
       "tipo": "DOC",
       "codigo": "EDUC-6006",
@@ -1823,7 +1823,7 @@ window.OFERTA = {
     {
       "id": "c23",
       "oculto": true,
-      "titulo": "INVESTIGACION DOCTORAL EN CURSO",
+      "titulo": "INVESTIGACIÓN DOCTORAL EN CURSO",
       "categoria": "posgrado",
       "tipo": "DOC",
       "codigo": "EDUC-6031",
@@ -2911,7 +2911,7 @@ window.OFERTA = {
     },
     {
       "id": "cmwut82sx1nx",
-      "titulo": "MENTALIDAD DE CRECIMIENTO PARA LIDERES",
+      "titulo": "MENTALIDAD DE CRECIMIENTO PARA LÍDERES",
       "categoria": "posgrado",
       "tipo": "MS",
       "codigo": "EDUC-4129",
@@ -2957,13 +2957,13 @@ window.OFERTA = {
     {
       "id": "p25",
       "nombre": "Gloria Naranjo",
-      "cargo": "Profesora de cátedra ",
+      "cargo": "Profesora de cátedra",
       "bio": []
     },
     {
       "id": "p20",
-      "nombre": "Tatiana Moreno Angel",
-      "cargo": "Profesora cátedra ",
+      "nombre": "Tatiana Moreno Ángel",
+      "cargo": "Profesora cátedra",
       "bio": []
     },
     {
@@ -2984,7 +2984,7 @@ window.OFERTA = {
     },
     {
       "id": "p17",
-      "nombre": "Jorge Andres Mejia Delgadillo",
+      "nombre": "Jorge Andrés Mejía Delgadillo",
       "cargo": "Profesor Asociado",
       "imagen": "media/prof-17.webp",
       "areas": [
@@ -2998,7 +2998,7 @@ window.OFERTA = {
     },
     {
       "id": "p16",
-      "nombre": "Hans Walter Cabra Hernandez",
+      "nombre": "Hans Walter Cabra Hernández",
       "cargo": "Profesor Asistente",
       "imagen": "media/prof-p16-taller.webp",
       "areas": [
@@ -3013,7 +3013,7 @@ window.OFERTA = {
     },
     {
       "id": "p15",
-      "nombre": "Ana Maria Velasquez Niño",
+      "nombre": "Ana María Velásquez Niño",
       "cargo": "Profesora Titular",
       "imagen": "media/prof-p15-final.webp",
       "areas": [
@@ -3029,7 +3029,7 @@ window.OFERTA = {
     },
     {
       "id": "p14",
-      "nombre": "Paula Bibiana Garcia Cardona",
+      "nombre": "Paula Bibiana García Cardona",
       "cargo": "Profesora Asociada",
       "imagen": "media/prof-p14-taller.webp",
       "areas": [
@@ -3060,7 +3060,7 @@ window.OFERTA = {
     },
     {
       "id": "p12",
-      "nombre": "Jose Dario Herrera Gonzalez",
+      "nombre": "José Darío Herrera González",
       "cargo": "Profesor Asociado",
       "imagen": "media/prof-p12-taller.webp",
       "areas": [
@@ -3092,7 +3092,7 @@ window.OFERTA = {
     },
     {
       "id": "p10",
-      "nombre": "Gary Alberto Cifuentes Alvarez",
+      "nombre": "Gary Alberto Cifuentes Álvarez",
       "cargo": "Profesor Asociado",
       "imagen": "media/prof-p10-taller.webp",
       "areas": [
@@ -3160,7 +3160,7 @@ window.OFERTA = {
     },
     {
       "id": "p6",
-      "nombre": "Eduardo Escallon Largacha",
+      "nombre": "Eduardo Escallón Largacha",
       "cargo": "Profesor Asociado",
       "imagen": "media/prof-p6-taller.webp",
       "areas": [
@@ -3193,7 +3193,7 @@ window.OFERTA = {
     },
     {
       "id": "p4",
-      "nombre": "Julian Patricio Mariño Von Hildebrand",
+      "nombre": "Julián Patricio Mariño Von Hildebrand",
       "cargo": "Profesor Asociado",
       "bio": [
         "Matemático con maestría en este mismo campo de la Universidad de los Andes; candidato a doctor en el Instituto de Lógica y Fundamentos de la Matemática de la Universidad Albert Ludwig de Friburgo, Alemania, con posdoctorado en el Instituto Tecnológico Israelí, Technion, de Haifa. Desde 2015 ocupa el cargo de director del Centro de Evaluación y Medición. Tiene más de veinticinco años de experiencia como consultor en temas de evaluación de programas y políticas de gobierno y es especialista en evaluación educativa. Fue director de Evaluación en el Instituto Colombiano para la Evaluación de la Educación (Icfes) entre 2007 y 2015."
@@ -3201,14 +3201,14 @@ window.OFERTA = {
     },
     {
       "id": "p3",
-      "nombre": "Nicolas Juan Camilo Aguilar Forero",
+      "nombre": "Nicolás Juan Camilo Aguilar Forero",
       "cargo": "Profesor Asociado",
       "bio": []
     },
     {
       "id": "p2",
       "nombre": "Andrea Del Pilar Solano Vargas",
-      "cargo": "Profesora cátedra ",
+      "cargo": "Profesora cátedra",
       "bio": []
     },
     {
@@ -3227,14 +3227,14 @@ window.OFERTA = {
     },
     {
       "id": "pmwut82svp48",
-      "nombre": "Alvaro Andres Pinzon Ricaurte",
+      "nombre": "Álvaro Andrés Pinzón Ricaurte",
       "cargo": "Profesor Asociado",
       "imagen": "media/prof-pmwut82svp48-taller.webp",
       "bio": []
     },
     {
       "id": "pmwut82sxdtl",
-      "nombre": "Luz Adriana Osorio Gomez",
+      "nombre": "Luz Adriana Osorio Gómez",
       "cargo": "Profesora",
       "imagen": "media/prof-osorio.webp",
       "linkedin": "https://co.linkedin.com/in/luz-adriana-osorio-g%C3%B3mez-18710228",
