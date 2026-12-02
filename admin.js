@@ -28,6 +28,7 @@
   const LS = (() => { try { localStorage.setItem("__t", "1"); localStorage.removeItem("__t"); return localStorage; } catch (e) { return null; } })();
 
   let publicado = clone(window.OFERTA);
+  let abierto = clone(window.OFERTA);   // lo que había en el sitio al abrir el editor (o tras la última publicación propia)
   let D = clone(publicado);
   let base = generar(D);
   let pendientes = {};          // ruta → { b64, dataUrl } de fotos subidas sin publicar
@@ -939,8 +940,22 @@
     return lista;
   }
 
+  /* Antes de publicar, compara el datos.js del sitio con el que se abrió en este editor. Si otra persona
+     (u otra pestaña) publicó después, no lo sobrescribe: se pide recargar (los cambios quedan en el borrador). */
+  async function sitioSinCambios(rama) {
+    const r = await ghFetch(rutaRepo("datos.js") + "?ref=" + encodeURIComponent(rama));
+    if (!r.ok) throw new Error(mensajeGh(r.status, "datos.js"));
+    const j = await r.json();
+    const bin = atob(String(j.content || "").replace(/\s/g, ""));
+    const texto = new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0)));
+    const w = {};
+    try { new Function("window", texto)(w); } catch (e) { return false; }
+    return !!w.OFERTA && generar(w.OFERTA) === generar(abierto);
+  }
+
   async function publicarGitHub(lista) {
     const rama = gh.branch || "main";
+    if (!(await sitioSinCambios(rama))) throw new Error("el sitio cambió desde que abriste este editor (alguien más publicó). Recarga la página: tus cambios quedan guardados en el borrador, revisa que no borren lo nuevo y vuelve a publicar");
     for (const a of lista) {
       const ruta = rutaRepo(a.ruta);
       const leer = await ghFetch(ruta + "?ref=" + encodeURIComponent(rama));
@@ -969,6 +984,7 @@
   function trasGuardar(enviado, texto, lista) {
     base = texto;
     publicado = enviado;
+    abierto = clone(enviado);
     lista.forEach((a) => { delete pendientes[a.ruta]; });
     cambio(); pintarForms();
   }
