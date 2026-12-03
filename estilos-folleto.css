@@ -1,5 +1,5 @@
-/* Prueba de look «folleto»: estética de los folletos de licenciaturas y del nodo QR.
-   Solo se aplica con ?look=folleto (app.js pone data-look="folleto" en <html>). */
+/* Look «folleto»: estética de los folletos de licenciaturas y del nodo QR.
+   index.html pone data-look="folleto" en <html>. */
 html[data-look="folleto"] {
   --paper: #f7f4ec; --ink: #141414; --gris: #6b6b6b; --linea: #e4dfd2; --surface: #fffdf8;
   --red: #d8382d; --blue: #2347c5; --verde: #12a95a; --yellow: #e9a63a; --pink: #f4c3cb;

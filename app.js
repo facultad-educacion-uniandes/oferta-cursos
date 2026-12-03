@@ -36,14 +36,12 @@ PENSUMS.push(
 const urlPensum = (p) => (p.tipo === 'nodo' ? pensumUrl(p.id) : p.src);
 const pensumUrl = (id) => NODO + 'pensum/ver.html?p=' + encodeURIComponent(id) + '&src=oferta-cursos';   // src: la analítica del nodo distingue estas visitas
 
-/* ---- Prueba de look «folleto» (estética de los folletos y del nodo): se activa con ?look=folleto ---- */
-const FOLLETO = document.documentElement.dataset.look === 'folleto';   // lo activa el <head> de index.html con ?look=folleto
-// En el look folleto los títulos (que vienen en MAYÚSCULAS) se muestran en tipo oración
+/* ---- Look «folleto» (estética de los folletos y del nodo). Los títulos (vienen en MAYÚSCULAS) se muestran en tipo oración ---- */
 const SIGLAS = { cbu: 'CBU', ia: 'IA', 'edu+ia': 'EDU+IA', steam: 'STEAM', 'conecta-te': 'CONECTA-TE', i: 'I', ii: 'II', iii: 'III', iv: 'IV', v: 'V', vi: 'VI' };
 // la sigla se reconoce aunque vaya pegada a puntuación («IA:», «(CBU)»)
 const oracion = (t) => { const x = String(t || '').toLowerCase().replace(/[^\s]+/g, (w) => { const m = /^([("¿¡]*)(.*?)([.,:;)"?!]*)$/.exec(w); return m[1] + (SIGLAS[m[2]] || m[2]) + m[3]; }); return x.charAt(0).toUpperCase() + x.slice(1); };
-const tit = (t) => (FOLLETO ? oracion(t) : t);
-const encabezado = (plano, conEm) => (FOLLETO ? conEm : esc(plano));
+const tit = oracion;
+const encabezado = (plano, conEm) => conEm;
 
 /* ---- obligatoria / electiva según la pestaña de posgrado ---- */
 function matchesTrack(pn, track) {
@@ -206,22 +204,8 @@ function header(active) {
     + '<div class="tabs">' + tabBtn('pregrado', 'Pregrado', active) + tabBtn('posgrado', 'Posgrado', active) + tabBtn('profes', 'Profes', active) + tabBtn('pensums', 'Pensums', active) + '</div>'
     + '</div></header>';
 }
-const navBtn = (v, l, cls) => '<button class="navbtn ' + cls + '" onclick="go(\'' + v + '\')"><span class="t">' + l + '</span></button>';
-const letras = (t) => [...t].map((c, i) => '<span class="l" style="--l:' + i + '">' + c + '</span>').join('');
-function renderHome() {
-  if (FOLLETO) return renderHomeFolleto();
-  app.innerHTML = '<div class="home">'
-    + '<div class="blob" style="top:-128px;right:-128px;width:384px;height:384px"></div>'
-    + '<div class="blob" style="bottom:-160px;left:-160px;width:448px;height:448px"></div>'
-    + '<div class="inner"><div class="hero">' + (PERIODO ? '<span class="periodo">Oferta ' + esc(PERIODO) + '</span>' : '') + '<h1 class="display" aria-label="Cursos">' + letras('Cursos') + '</h1><p class="sub display">Facultad de Educación</p><div class="rule"></div></div>'
-    + '<div class="navgrid"><div class="navgrid two">' + navBtn('pregrado', 'PREGRADO', '') + navBtn('posgrado', 'POSGRADO', '') + '</div>'
-    + '<div class="navgrid two">' + navBtn('profes', 'PROFES', 'small') + navBtn('pensums', 'PENSUMS', 'small') + '</div></div>'
-    + '<img class="logo" src="assets/logo-faceduc.webp" alt="Universidad de los Andes · Facultad de Educación · 10 años transformando la educación" width="900" height="123">'
-    + '</div></div>';
-}
-
 const LOGO = '<img class="logo" src="assets/logo-faceduc.webp" alt="Universidad de los Andes · Facultad de Educación · 10 años transformando la educación" width="900" height="123">';
-function renderHomeFolleto() {
+function renderHome() {
   const item = (n, v, txt) => '<button class="fol-item" onclick="go(\'' + v + '\')"><em>0' + n + '</em><span>' + txt + '</span><i class="fol-flecha" aria-hidden="true">→</i></button>';
   app.innerHTML = '<div class="fol-home"><i class="fol-sol" aria-hidden="true"></i><div class="fol-in">'
     + LOGO
@@ -275,13 +259,11 @@ function courseCard(c, track, i) {
   const conc = (c.concentraciones || []).length ? '<span class="conc">' + (c.concentraciones.length > 1 ? 'Concentraciones: ' : 'Concentración: ') + esc(c.concentraciones.join(' · ')) + '</span>' : '';
   const h3 = (t) => '<h3 class="display">' + esc(tit(t)) + (c.titulo2 ? '<br>' + esc(tit(c.titulo2)) : '') + '</h3>' + conc;
   const temasCard = temaChips((c.temas || []).slice(0, 3), false);
-  let head = h3(c.titulo) + temasCard;
-  if (FOLLETO) {   // mismo orden que las tarjetas de pensum: antetítulo, nombre, datos, enlace
-    const cbu = /^CBU\s*-\s*/i;
-    const ante = cbu.test(c.titulo || '') ? 'CBU' : NIVELES[c.tipo];
-    const datos = [c.creditos ? c.creditos + (c.creditos === 1 ? ' crédito' : ' créditos') : '', c.modalidad ? (MODLABEL[c.modalidad] || c.modalidad) : ''].filter(Boolean).join(' · ');
-    head = (ante ? '<span class="cur-ante">' + ante + '</span>' : '') + h3((c.titulo || '').replace(cbu, '')) + (datos ? '<span class="cur-datos">' + esc(datos) + '</span>' : '') + temasCard + '<span class="cur-ver">Ver curso</span>';
-  }
+  // mismo orden que las tarjetas de pensum: antetítulo, nombre, datos, enlace
+  const cbu = /^CBU\s*-\s*/i;
+  const ante = cbu.test(c.titulo || '') ? 'CBU' : NIVELES[c.tipo];
+  const datos = [c.creditos ? c.creditos + (c.creditos === 1 ? ' crédito' : ' créditos') : '', c.modalidad ? (MODLABEL[c.modalidad] || c.modalidad) : ''].filter(Boolean).join(' · ');
+  const head = (ante ? '<span class="cur-ante">' + ante + '</span>' : '') + h3((c.titulo || '').replace(cbu, '')) + (datos ? '<span class="cur-datos">' + esc(datos) + '</span>' : '') + temasCard + '<span class="cur-ver">Ver curso</span>';
   return '<div class="card" style="--i:' + Math.min(i, 11) + '" onclick="openCourse(' + jsq(c.id) + ')" role="button" tabindex="0" onkeydown="teclaTarjeta(event, this)">'
     + '<div class="head">' + head + '</div>'
     + '<div class="imgarea">' + img + reqHtml
