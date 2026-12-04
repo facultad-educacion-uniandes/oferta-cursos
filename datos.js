@@ -2794,7 +2794,6 @@ window.OFERTA = {
     },
     {
       "id": "cmwut82swgoy",
-      "oculto": true,
       "titulo": "EDUCACIÓN PROPIA, INTERCULTURAL Y ANTIRRACISTA",
       "categoria": "posgrado",
       "tipo": "MS",
