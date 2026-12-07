@@ -54,6 +54,33 @@ window.OFERTA = {
       ]
     },
     {
+      "id": "c91",
+      "titulo": "SEMILLERO IGUALDAD DE OPORTUNIDADES",
+      "categoria": "pregrado",
+      "tipo": "LIC",
+      "codigo": "EDUC-1115",
+      "creditos": 1,
+      "semanas": 16,
+      "modalidad": "PRESENCIAL",
+      "descripcion": [
+        "El semillero tiene por objetivo formar a jóvenes investigadores en el análisis y comprensión de problemáticas de política social. Mediante el análisis de datos cuantitativos y cualitativos y revisiones de literatura, aprenderemos sobre desigualdad en educación, cierre de brechas de género en educación y la importancia de la evidencia empírica para formular políticas sociales en el contexto de América Latina, y particularmente de Colombia."
+      ],
+      "temas": [
+        "Investigación educativa",
+        "Política y liderazgo",
+        "Diversidad e interculturalidad"
+      ],
+      "obligatoriaEn": [],
+      "electivaEn": [],
+      "secciones": [
+        {
+          "nrc": "87696",
+          "horario": [],
+          "profesores": []
+        }
+      ]
+    },
+    {
       "id": "c89",
       "oculto": true,
       "titulo": "NEURODESARROLLO Y REGULACIÓN EMOCIONAL EN LA PRIMERA INFANCIA",
