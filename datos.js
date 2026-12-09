@@ -1427,6 +1427,7 @@ window.OFERTA = {
     },
     {
       "id": "c57",
+      "oculto": true,
       "titulo": "TESIS 2",
       "categoria": "posgrado",
       "tipo": "MS",
@@ -2833,7 +2834,6 @@ window.OFERTA = {
       "descripcion": [
         "Este curso explora críticamente las relaciones entre educación, cultura, poder y justicia social en contextos diversos. A partir de los aportes de los pueblos indígenas, afrodescendientes y otras comunidades históricamente marginadas, analiza las bases conceptuales y políticas de la educación propia, la interculturalidad y las pedagogías antirracistas. Los estudiantes examinarán cómo los sistemas educativos pueden reproducir o transformar desigualdades, y desarrollarán propuestas pedagógicas, curriculares e investigativas orientadas al reconocimiento de la diversidad, el diálogo de saberes, la equidad y la construcción de sociedades más democráticas e inclusivas en Colombia y América Latina."
       ],
-      "observaciones": "Curso exclusivo para estudiantes del Convenio Chocó (Maestría en Educación – Profundización).",
       "concentraciones": [
         "Innovación Curricular y Pedagógica"
       ],
@@ -2852,7 +2852,7 @@ window.OFERTA = {
           "profesores": [
             "p7"
           ],
-          "nota": "Solo Convenio Chocó"
+          "nota": ""
         }
       ]
     },
