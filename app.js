@@ -350,10 +350,10 @@ function renderProfes() {
 
 /* ---- fichas (drawers) ---- */
 /* Pensum: se muestra en una ventana sobre la página con el visor que ya existe en el nodo */
-function openPensum(id) {
+function mostrarPensum(id) {
   const p = PENSUMS.find((x) => x.id === id);
   if (!p) return;
-  closeDrawer(true);
+  cerrarFicha(true);
   const div = document.createElement('div'); div.id = 'drawer-root';
   const url = urlPensum(p), nombre = p.prefijo + ' ' + p.nombre;
   const cuerpo = p.tipo === 'imagen'
@@ -368,7 +368,7 @@ function openPensum(id) {
   document.body.appendChild(div); document.body.style.overflow = 'hidden';
   div.querySelector('.closeb').focus();
 }
-function closeDrawer(instantaneo) {
+function cerrarFicha(instantaneo) {
   const b = document.getElementById('drawer-root');
   if (!b) return;
   b.removeAttribute('id');
@@ -384,7 +384,7 @@ const temasDe = (x) => (x.areas || x.temas || []).slice(0, 3);
 // Las tarjetas no son <button> (adentro van los botones de tema): Enter o espacio las abren como un botón
 function teclaTarjeta(e, el) { if ((e.key === 'Enter' || e.key === ' ') && e.target === el) { e.preventDefault(); el.click(); } }
 const temaChips = (lista, tocar) => lista.length ? '<div class="pareas' + (tocar ? ' tocar' : '') + '">' + lista.map(t => '<button type="button" onclick="event.stopPropagation();openTema(' + esc(jsq(t)) + ')">' + esc(t) + '</button>').join('') + '</div>' : '';
-function openTema(t) {
+function mostrarTema(t) {
   const cursos = CURSOS.filter(c => (c.temas || []).includes(t));
   const profes = PROFS.filter(p => (p.areas || []).includes(t) && cursosDe(p.id).length);
   const item = (c) => '<button class="courselink" onclick="openCourse(' + jsq(c.id) + ')"><span class="pt ' + (c.categoria === 'pregrado' ? 'g' : 'k') + '">' + esc(c.tipo) + '</span><span class="ct display">' + esc(tit(c.titulo)) + '</span>' + (c.codigo ? '<span class="cc">' + esc(c.codigo) + '</span>' : '') + '</button>';
@@ -397,7 +397,7 @@ function openTema(t) {
     + (cursos.length || profes.length ? '' : '<p class="tema-sub">Todavía no hay cursos ni profes con este tema en el periodo.</p>') + '</div>');
 }
 function mountDrawer(html) {
-  closeDrawer(true);
+  cerrarFicha(true);
   const div = document.createElement('div'); div.id = 'drawer-root';
   div.innerHTML = '<div class="backdrop" onclick="closeDrawer()"></div><div class="drawer" role="dialog" aria-modal="true">' + html + '</div>';
   document.body.appendChild(div); document.body.style.overflow = 'hidden';
@@ -405,7 +405,7 @@ function mountDrawer(html) {
 }
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDrawer(); });
 
-function openCourse(id) {
+function mostrarCurso(id) {
   const c = CURSOS.find(x => x.id === id);
   if (!c) return;
   if (Date.now() - cuposIntento > 30000) pedirCupos();   // al abrir una ficha, lectura reciente
@@ -445,7 +445,7 @@ function openCourse(id) {
     + temaChips((c.temas || []).slice(0, 3), true)
     + secHtml + (c.descripcion && c.descripcion.length ? '<div style="margin-top:24px">' + parrafos(c.descripcion) + '</div>' : '') + reqTags + info + '</div>');
 }
-function openProf(id) {
+function mostrarProfe(id) {
   const p = PROF.get(id);
   if (!p) return;
   const cursos = cursosDe(id);
@@ -463,7 +463,45 @@ function openProf(id) {
 }
 
 /* ---- acciones ---- */
-function go(v) { state.view = v; state.search = ''; state.modality = 'all'; state.requirement = 'all'; state.posTab = 0; state.penNivel = 'pregrado'; closeDrawer(true); window.scrollTo(0, 0); animar = true; render(); }
+/* ---- navegación con historial: cada sección y cada ficha tiene su dirección (#pregrado, #profes/curso/c91…),
+   así el gesto o la flecha de «atrás» del navegador y la ← de las fichas mueven dentro del sitio sin sacarlo de la página ---- */
+const VISTAS = ['home', 'pregrado', 'posgrado', 'profes', 'pensums'];
+const FICHAS = { curso: mostrarCurso, profe: mostrarProfe, tema: mostrarTema, pensum: mostrarPensum };
+function leerRuta() {
+  const [v, tipo, id] = location.hash.slice(1).split('/').map((x) => { try { return decodeURIComponent(x); } catch (e) { return x; } });
+  return { vista: VISTAS.includes(v) ? v : 'home', tipo: FICHAS[tipo] ? tipo : '', id: id || '' };
+}
+const hashDe = (vista, tipo, id) => (vista === 'home' && !tipo ? location.pathname + location.search : '#' + vista + (tipo ? '/' + tipo + '/' + encodeURIComponent(id) : ''));
+function navegar(vista, tipo, id) {
+  const destino = hashDe(vista, tipo, id);
+  history.replaceState(Object.assign({}, history.state, { y: window.scrollY }), '');   // al volver, la lista queda donde estaba
+  history.pushState({ app: true }, '', destino);
+  aplicarRuta();
+}
+let volviendo = false;   // history.back() es asíncrono: un segundo cierre (Esc + ←) no debe retroceder otra vez
+function aplicarRuta(y, inicio) {
+  volviendo = false;
+  const r = leerRuta();
+  if (inicio || r.vista !== state.view) {
+    state.view = r.vista; state.search = ''; state.modality = 'all'; state.requirement = 'all'; state.posTab = 0; state.penNivel = 'pregrado';
+    cerrarFicha(true); animar = true; render(); window.scrollTo(0, y || 0);
+  }
+  if (r.tipo) { cerrarFicha(true); FICHAS[r.tipo](r.id); }   // si la ficha no existe, no queda abierta la anterior
+  else cerrarFicha();
+}
+window.addEventListener('popstate', (e) => aplicarRuta(e.state && e.state.y));
+function go(v) { if (v === state.view && !leerRuta().tipo) { window.scrollTo(0, 0); return; } navegar(v); }
+const openCourse = (id) => navegar(state.view, 'curso', id);
+const openProf = (id) => navegar(state.view, 'profe', id);
+const openTema = (t) => navegar(state.view, 'tema', t);
+const openPensum = (id) => navegar(state.view, 'pensum', id);
+// Cerrar una ficha (←, ✕, fondo o Esc) es volver atrás; si se entró directo con el enlace de la ficha, se queda en la sección
+function closeDrawer() {
+  if (!leerRuta().tipo) return cerrarFicha();
+  if (volviendo) return;
+  if (history.state && history.state.app) { volviendo = true; history.back(); }
+  else { history.replaceState(null, '', hashDe(state.view)); cerrarFicha(); }
+}
 function onSearch(v) { state.search = v; searchFocus = true; render(); }
 function setMod(m) { state.modality = m; searchFocus = false; animar = true; render(); }
 function setReq(r) { state.requirement = r; searchFocus = false; animar = true; render(); }
@@ -472,5 +510,5 @@ function setPenNivel(n) { if (n === state.penNivel) return; state.penNivel = n; 
 function setPosTab(i) { state.posTab = i; state.requirement = 'all'; state.modality = 'all'; animar = true; render(); }
 function restoreSearchFocus() { if (searchFocus) { const el = app.querySelector('input[type=search]'); if (el) { el.focus(); el.setSelectionRange(el.value.length, el.value.length); } searchFocus = false; } }
 
-render();
+aplicarRuta(0, true);
 pedirCupos();

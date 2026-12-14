@@ -62,6 +62,7 @@ window.OFERTA = {
       "creditos": 1,
       "semanas": 16,
       "modalidad": "PRESENCIAL",
+      "imagen": "media/course-91.webp",
       "descripcion": [
         "El semillero tiene por objetivo formar a jóvenes investigadores en el análisis y comprensión de problemáticas de política social. Mediante el análisis de datos cuantitativos y cualitativos y revisiones de literatura, aprenderemos sobre desigualdad en educación, cierre de brechas de género en educación y la importancia de la evidencia empírica para formular políticas sociales en el contexto de América Latina, y particularmente de Colombia."
       ],
